@@ -22,7 +22,7 @@ Sentetik gürültünün bütün parametreleri (görüntü başına σ, a, b; öz
 9×9 çekirdek) yalnızca eğitim görüntülerinden ölçülür; böylece koşullar gürültünün gücünde değil yapısında ayrışır.
 Klasik Wiener, TV ve NLM temel çizgidir. Ana ölçüt, sentetik modelin G ile Gerçek arasındaki açığın ne kadarını
 kapattığıdır (açık kapama oranı). Ek olarak 2×2 bileşen ablasyonu (sinyale bağlılık × ilişki) ve derinlik ablasyonu
-(DnCNN-8 ve DnCNN-17) yapılır. Denklemler ve tasarım kararları: `TASARIM.md`; rapor: `rapor/cikti/BIL458_Proje_Raporu.docx`.
+(DnCNN-8 ve DnCNN-17) yapılır. Denklemler ve tasarım kararları: `TASARIM.md`; rapor: `rapor/cikti/BIL458_Proje_Raporu.pdf` (Word kaynağı `.docx`).
 
 ## Klasör yapısı
 ```
