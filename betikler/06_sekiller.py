@@ -145,7 +145,7 @@ def sekil8(df, meta, modeller, klasik_param, cihaz, klasor):
         ornekler.append({"baslik": _blok_basligi(meta, s["goruntu"], int(s["blok"])), "goruntuler": g,
                          "olcumler": olc})
     tohumlar = sorted({t for t, _ in modeller.values()})
-    print(f"  Şekil 8 blokları: {a['goruntu']}#{int(a['blok'])}, {b['goruntu']}#{int(b['blok'])} "
+    print(f"  sekil08 blokları: {a['goruntu']}#{int(a['blok'])}, {b['goruntu']}#{int(b['blok'])} "
           f"(DnCNN tohum {tohumlar})")
     return cizim.sekil_nitel(ornekler, klasor)
 
@@ -169,7 +169,7 @@ def sekil9(df, meta, modeller, etiket, cihaz, klasor):
         x_hat = nicemle(dncnn_uygula(net, y[None], cihaz)[0])
         satirlar.append({"y": y, "x": x, "x_hat": x_hat, "psnr": psnr(x_hat, x), "girdi_psnr": psnr(y, x),
                          "baslik": _blok_basligi(meta, s["goruntu"], int(s["blok"]))})
-    print(f"  Şekil 9: {etiket} (görüntülenen tahmin tohum {tohum}), bloklar: "
+    print(f"  sekil09: {etiket} (görüntülenen tahmin tohum {tohum}), bloklar: "
           + ", ".join(f"{r.goruntu}#{int(r.blok)}" for r in kotu.itertuples()))
     return cizim.sekil_en_kotu(satirlar, etiket, klasor)
 

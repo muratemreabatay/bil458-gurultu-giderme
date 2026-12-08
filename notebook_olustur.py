@@ -903,7 +903,7 @@ kod(gomulu(
        "sentetik_ornek_np": "Numpy sarmalayıcı (şekiller ve analiz için)"})]))
 
 kod(r'''
-# Aynı temiz kırpıntıda gerçek ve dört sentetik gürültü (rapor Şekil 4, betikler/06_sekiller.py ile aynı kod)
+# Aynı temiz kırpıntıda gerçek ve dört sentetik gürültü (sonuclar/sekiller/sekil04, betikler/06_sekiller.py ile aynı kod)
 goster(sekiller06.sekil4(PARAMS, meta_i, NB_SEKIL), genislik=850)
 display(Markdown("**Şekil 4.3.** Aynı temiz kırpıntıda gerçek gürültü ve görüntünün kendi parametreleriyle üretilen G, GC, PG, PGC "
                  "gürültüleri; alt satır artık $n = y - x$ (aynı ölçek)."))
@@ -1239,7 +1239,7 @@ if SONUCLAR is not None:
 ''')
 
 kod(r'''
-# 6.6 Şekiller: sonuç çubukları ve nitel karşılaştırma (rapor Şekil 6 ve 8 ile aynı kod)
+# 6.6 Şekiller: sonuç çubukları ve nitel karşılaştırma (sekil06 ve sekil08 ile aynı kod; sekil08 raporda Şekil 3)
 if SONUCLAR is not None:
     goster(cizim.sekil_sonuclar(OZET, NB_SEKIL))
     display(Markdown("**Şekil 6.1.** Test kümesinde girdiye göre PSNR ve SSIM kazancı; hata çubukları 3 tohum arası std."))
@@ -1372,7 +1372,7 @@ Ardından hata, temiz parlaklığa (8 eşit aralık) ve dokuya (Sobel büyüklü
 ''')
 
 kod(r'''
-# 8.1 En kötü 5 blok: tablo ve görselleştirme (rapor Şekil 9 ile aynı kod)
+# 8.1 En kötü 5 blok: tablo ve görselleştirme (sekil09 ile aynı kod; raporda Şekil 5)
 from gurultu.analiz import en_kotu_ornekler, luma, sobel_buyuklugu
 
 KOTU_YONTEM = next((e for e in ("PGC", "Gercek", "G", "PG", "GC") if SONUCLAR is not None and e in ETIKETLER), None)
@@ -1448,7 +1448,7 @@ if SONUCLAR is not None and KOTU_YONTEM is not None:
 ''')
 
 kod(r'''
-# 8.3 Parlaklık ve doku kırılımı (sonuclar/parlaklik_doku.csv; rapor Şekil 7 ile aynı kod)
+# 8.3 Parlaklık ve doku kırılımı (sonuclar/parlaklik_doku.csv; sekil07 ile aynı kod; raporda Bölüm 5.1'de sayılarla)
 PD_YOLU = SONUC_KLASORU / "parlaklik_doku.csv"
 if not PD_YOLU.exists():
     eksik(PD_YOLU.name, "python betikler/05_degerlendir.py")
