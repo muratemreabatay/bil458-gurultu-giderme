@@ -1,0 +1,10 @@
+<!--
+Özet: 200–250 kelime, tek paragraf, kaynak/şekil/kısaltma açıklaması yok.
+Sıra: problem ve önemi → yöntem → veri seti → ana nicel bulgu → temel sonuç.
+8 Ara 2026 test sonuçlarına göre yazıldı.
+-->
+# Özet
+
+Akıllı telefon fotoğraflarındaki gürültüyü gidermek için kullanılan derin ağlar çoğunlukla yapay beyaz Gauss gürültüsüyle eğitilir; oysa gerçek kamera gürültüsü sinyale bağlıdır ve kamera içi işlemler nedeniyle uzamsal ve kanallar arası ilinti taşır. Bu çalışmada eğitim gürültüsünün hangi bileşenlerinin gerçek gürültüdeki başarımı belirlediği denetimli bir deneyle incelenmiştir. Aynı DnCNN ağı, aynı temiz yamalar ve aynı eğitim protokolüyle beş koşulda eğitilmiştir: beyaz Gauss, ilintili Gauss, Poisson–Gauss, ilintili Poisson–Gauss ve gerçek gürültülü/temiz çiftler. Sentetik gürültünün bütün parametreleri yalnızca eğitim görüntülerinden kestirilmiştir. Wiener, toplam değişinti ve yerel olmayan ortalamalar yöntemleri klasik temel çizgi olarak kullanılmıştır. Deneyler, beş telefonla çekilmiş {{n_cift}} görüntü çiftinden oluşan SIDD-Small veri setinde, sahne düzeyinde ayrılmış eğitim, doğrulama ve test kümeleriyle yapılmış; her model üç tohumla eğitilmiştir. Test kümesinde beyaz Gauss gürültüsüyle eğitilen model {{psnr_G}} ± {{std_G}} dB, gerçek çiftlerle eğitilen model {{psnr_Gercek}} ± {{std_Gercek}} dB PSNR vermiştir. İlintili Poisson–Gauss modeli {{psnr_PGC}} ± {{std_PGC}} dB ile aradaki {{acik_db}} dB'lik açığın {{oran_PGC_yuzde}}'ini kapatmıştır. İki bileşenin her biri tek başına yaklaşık 1,1 dB kazanç sağlamış, etkileri neredeyse toplanmıştır. Beyaz Gauss modeli en iyi klasik yöntemden anlamlı biçimde ayrışmazken ilintili Poisson–Gauss modeli onu açık farkla geçmiştir. Sonuçlar, ham veri gerektirmeden sRGB görüntülerden kestirilen basit bir gürültü modelinin gerçek veriye yakın başarım sağlayabildiğini, kalan küçük açığın ise düşük ISO görüntülerinde toplandığını göstermektedir.
+
+**Anahtar kelimeler:** gürültü giderme, gerçek kamera gürültüsü, Poisson–Gauss gürültüsü, uzamsal ilintili gürültü, DnCNN

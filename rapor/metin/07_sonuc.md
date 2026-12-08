@@ -1,0 +1,11 @@
+<!--
+İSKELET: koordinatör test sonuçlarından sonra isteyecek. 0,5–1 sayfa: ana bulgu sayısal olarak,
+katkılar, sınırlılıklar, somut gelecek çalışma önerileri.
+-->
+# 7. Sonuç ve Öneriler
+
+Bu çalışmada aynı DnCNN ağı, gürültü modeli dışında her şeyi aynı tutularak beş farklı gürültüyle eğitilmiş ve SIDD'nin sahne düzeyinde ayrılmış test görüntülerinde değerlendirilmiştir. Beyaz Gauss gürültüsüyle eğitilen model ile gerçek çiftlerle eğitilen model arasındaki açık {{acik_db}} dB'dir; sinyale bağlı varyans ve uzamsal/kanal ilintisini birlikte içeren model bu açığın {{oran_PGC_yuzde}} kadarını kapatmıştır. İki bileşenin her biri yaklaşık 1,1–1,2 dB kazanç sağlamış ve etkileri neredeyse toplanmıştır; H1, H2 ve H3 desteklenmiş, H4 kısmen desteklenmiştir. Gauss gürültüsüyle eğitilen model klasik TV'den anlamlı biçimde iyi değilken, iki bileşeni içeren model TV'yi açık farkla geçmiştir. Kalan küçük açık düşük ISO görüntülerinde toplanmıştır. Sonuç olarak, ham veri ya da kamera hattı bilgisi olmadan, yalnızca sRGB çiftlerinden ölçülen basit bir gürültü modeliyle gerçek veriye çok yakın bir başarım elde edilebilmektedir.
+
+Çalışmanın katkıları, gürültü modeli bileşenlerinin etkisini denetimli bir 2×2 ablasyonla ayırması, gürültü parametrelerini yalnızca sRGB eğitim çiftlerinden kestirmesi ve sonuçları sızıntısız bir bölünme, üç tohum ve eşleştirilmiş sınamalarla raporlamasıdır. Başlıca sınırlılıklar küçük ve iki test sahnesine dayanan veri, bütün telefonlar için ortak tek bir ilinti çekirdeği ve dizüstü bilgisayarla sınırlı eğitim süresidir.
+
+Gelecek çalışmalar sonuçlara göre şöyle önceliklendirilebilir. (1) Kalan açık düşük ISO'da toplandığı için, kamera içi keskinleştirme ve sıkıştırmayı içeren ya da telefon ve ISO'ya bağlı çekirdekler kullanan bir gürültü modeli ilk adım olmalıdır. (2) Gerçek kullanımda gürültü parametreleri bilinmediğinden, parametrelerin eğitim dağılımından örneklendiği kör bir eğitim denenmelidir. (3) D = 17 bu bütçede yakınsamadığı için daha uzun eğitimle derinliğin etkisi yeniden ölçülmelidir. (4) Az sayıda gerçek çiftin sentetik verilerle birlikte kullanılması açığı tamamen kapatabilir. (5) BM3D ve CBDNet ile karşılaştırma ve SIDD-Medium ya da DND üzerinde dış geçerlilik ölçümü sonuçların genellenebilirliğini sınamalıdır.

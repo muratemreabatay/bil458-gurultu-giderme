@@ -1,0 +1,506 @@
+2026-12-07 17:05:52 Kuyruk başladı: ADIM=8000, python=/Users/muratemreabatay/Desktop/Okul/BIL458 Bilgisayarlı Görme/Dönem Projesi/proje/../.venv/bin/python
+2026-12-07 17:05:52 Başlıyor: G d17 s0
+[G_d17_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.4 sn
+  adım    400/8000  kayıp 2.399e-03  doğrulama PSNR  28.76 dB  lr 3.0e-04  275 ms/adım  geçen 1.7 dk  kalan ~33.1 dk
+  adım    800/8000  kayıp 1.465e-03  doğrulama PSNR  29.51 dB  lr 2.9e-04  306 ms/adım  geçen 3.7 dk  kalan ~33.7 dk
+  adım   1200/8000  kayıp 1.254e-03  doğrulama PSNR  29.84 dB  lr 2.8e-04  304 ms/adım  geçen 5.9 dk  kalan ~33.2 dk
+  adım   1600/8000  kayıp 4.336e-04  doğrulama PSNR  33.57 dB  lr 2.7e-04  285 ms/adım  geçen 8.0 dk  kalan ~32.1 dk
+  adım   2000/8000  kayıp 3.868e-04  doğrulama PSNR  34.24 dB  lr 2.6e-04  271 ms/adım  geçen 10.2 dk  kalan ~30.5 dk
+  adım   2400/8000  kayıp 3.024e-04  doğrulama PSNR  34.58 dB  lr 2.4e-04  271 ms/adım  geçen 12.1 dk  kalan ~28.2 dk
+  adım   2800/8000  kayıp 2.978e-04  doğrulama PSNR  34.88 dB  lr 2.2e-04  290 ms/adım  geçen 14.0 dk  kalan ~26.1 dk
+  adım   3200/8000  kayıp 2.578e-04  doğrulama PSNR  35.24 dB  lr 2.0e-04  313 ms/adım  geçen 16.1 dk  kalan ~24.1 dk
+  adım   3600/8000  kayıp 2.461e-04  doğrulama PSNR  34.88 dB  lr 1.8e-04  311 ms/adım  geçen 18.1 dk  kalan ~22.2 dk
+  adım   4000/8000  kayıp 2.543e-04  doğrulama PSNR  35.39 dB  lr 1.6e-04  309 ms/adım  geçen 20.2 dk  kalan ~20.2 dk
+  adım   4400/8000  kayıp 2.515e-04  doğrulama PSNR  35.26 dB  lr 1.3e-04  272 ms/adım  geçen 22.2 dk  kalan ~18.1 dk
+  adım   4800/8000  kayıp 2.514e-04  doğrulama PSNR  35.51 dB  lr 1.1e-04  286 ms/adım  geçen 24.1 dk  kalan ~16.1 dk
+  adım   5200/8000  kayıp 2.363e-04  doğrulama PSNR  35.03 dB  lr 8.9e-05  291 ms/adım  geçen 26.0 dk  kalan ~14.0 dk
+  adım   5600/8000  kayıp 2.308e-04  doğrulama PSNR  34.86 dB  lr 7.0e-05  277 ms/adım  geçen 27.9 dk  kalan ~12.0 dk
+  adım   6000/8000  kayıp 2.134e-04  doğrulama PSNR  35.07 dB  lr 5.2e-05  289 ms/adım  geçen 29.8 dk  kalan ~9.9 dk
+  adım   6400/8000  kayıp 2.079e-04  doğrulama PSNR  35.15 dB  lr 3.8e-05  277 ms/adım  geçen 31.7 dk  kalan ~7.9 dk
+  adım   6800/8000  kayıp 2.097e-04  doğrulama PSNR  35.28 dB  lr 2.6e-05  273 ms/adım  geçen 33.6 dk  kalan ~5.9 dk
+  adım   7200/8000  kayıp 2.059e-04  doğrulama PSNR  35.35 dB  lr 1.7e-05  292 ms/adım  geçen 35.5 dk  kalan ~3.9 dk
+  adım   7600/8000  kayıp 2.189e-04  doğrulama PSNR  34.86 dB  lr 1.2e-05  270 ms/adım  geçen 37.4 dk  kalan ~2.0 dk
+  adım   8000/8000  kayıp 2.009e-04  doğrulama PSNR  35.21 dB  lr 1.0e-05  300 ms/adım  geçen 39.4 dk  kalan ~0.0 dk
+[G_d17_s0] bitti: son doğrulama PSNR 35.21 dB (girdi 27.54 dB), 290.9 ms/adım, toplam 39.5 dk
+2026-12-07 17:45:24 Bitti: G d17 s0
+2026-12-07 17:45:24 Başlıyor: Gercek d17 s0
+[Gercek_d17_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.6 sn
+  adım    400/8000  kayıp 1.404e-03  doğrulama PSNR  31.86 dB  lr 3.0e-04  320 ms/adım  geçen 2.1 dk  kalan ~39.7 dk
+  adım    800/8000  kayıp 7.771e-04  doğrulama PSNR  34.77 dB  lr 2.9e-04  302 ms/adım  geçen 4.1 dk  kalan ~36.8 dk
+  adım   1200/8000  kayıp 6.130e-04  doğrulama PSNR  35.36 dB  lr 2.8e-04  287 ms/adım  geçen 6.1 dk  kalan ~34.7 dk
+  adım   1600/8000  kayıp 5.437e-04  doğrulama PSNR  35.72 dB  lr 2.7e-04  297 ms/adım  geçen 8.1 dk  kalan ~32.4 dk
+  adım   2000/8000  kayıp 5.106e-04  doğrulama PSNR  36.25 dB  lr 2.6e-04  321 ms/adım  geçen 10.1 dk  kalan ~30.2 dk
+  adım   2400/8000  kayıp 4.560e-04  doğrulama PSNR  36.26 dB  lr 2.4e-04  267 ms/adım  geçen 11.9 dk  kalan ~27.9 dk
+  adım   2800/8000  kayıp 4.494e-04  doğrulama PSNR  36.33 dB  lr 2.2e-04  268 ms/adım  geçen 13.8 dk  kalan ~25.5 dk
+  adım   3200/8000  kayıp 4.189e-04  doğrulama PSNR  36.73 dB  lr 2.0e-04  306 ms/adım  geçen 15.8 dk  kalan ~23.8 dk
+  adım   3600/8000  kayıp 3.944e-04  doğrulama PSNR  36.53 dB  lr 1.8e-04  265 ms/adım  geçen 17.9 dk  kalan ~21.9 dk
+  adım   4000/8000  kayıp 3.972e-04  doğrulama PSNR  36.86 dB  lr 1.6e-04  263 ms/adım  geçen 19.7 dk  kalan ~19.7 dk
+  adım   4400/8000  kayıp 3.997e-04  doğrulama PSNR  36.89 dB  lr 1.3e-04  294 ms/adım  geçen 21.6 dk  kalan ~17.7 dk
+  adım   4800/8000  kayıp 3.625e-04  doğrulama PSNR  37.06 dB  lr 1.1e-04  273 ms/adım  geçen 23.5 dk  kalan ~15.7 dk
+  adım   5200/8000  kayıp 3.758e-04  doğrulama PSNR  37.19 dB  lr 8.9e-05  280 ms/adım  geçen 25.5 dk  kalan ~13.7 dk
+  adım   5600/8000  kayıp 3.795e-04  doğrulama PSNR  37.03 dB  lr 7.0e-05  317 ms/adım  geçen 27.4 dk  kalan ~11.8 dk
+  adım   6000/8000  kayıp 3.380e-04  doğrulama PSNR  37.06 dB  lr 5.2e-05  277 ms/adım  geçen 29.4 dk  kalan ~9.8 dk
+  adım   6400/8000  kayıp 3.402e-04  doğrulama PSNR  37.45 dB  lr 3.8e-05  287 ms/adım  geçen 31.3 dk  kalan ~7.8 dk
+  adım   6800/8000  kayıp 3.460e-04  doğrulama PSNR  37.51 dB  lr 2.6e-05  276 ms/adım  geçen 33.3 dk  kalan ~5.9 dk
+  adım   7200/8000  kayıp 3.400e-04  doğrulama PSNR  37.56 dB  lr 1.7e-05  269 ms/adım  geçen 35.1 dk  kalan ~3.9 dk
+  adım   7600/8000  kayıp 3.548e-04  doğrulama PSNR  37.51 dB  lr 1.2e-05  267 ms/adım  geçen 37.0 dk  kalan ~1.9 dk
+  adım   8000/8000  kayıp 3.248e-04  doğrulama PSNR  37.57 dB  lr 1.0e-05  276 ms/adım  geçen 38.8 dk  kalan ~0.0 dk
+[Gercek_d17_s0] bitti: son doğrulama PSNR 37.57 dB (girdi 27.54 dB), 286.5 ms/adım, toplam 38.9 dk
+2026-12-07 18:24:20 Bitti: Gercek d17 s0
+2026-12-07 18:24:20 Başlıyor: PG d17 s0
+[PG_d17_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.0 sn
+  adım    400/8000  kayıp 1.157e-03  doğrulama PSNR  30.87 dB  lr 3.0e-04  277 ms/adım  geçen 1.9 dk  kalan ~35.6 dk
+  adım    800/8000  kayıp 9.770e-04  doğrulama PSNR  32.30 dB  lr 2.9e-04  275 ms/adım  geçen 3.8 dk  kalan ~33.9 dk
+  adım   1200/8000  kayıp 8.687e-04  doğrulama PSNR  32.43 dB  lr 2.8e-04  271 ms/adım  geçen 5.6 dk  kalan ~31.8 dk
+  adım   1600/8000  kayıp 8.387e-04  doğrulama PSNR  32.82 dB  lr 2.7e-04  271 ms/adım  geçen 7.4 dk  kalan ~29.7 dk
+  adım   2000/8000  kayıp 7.100e-04  doğrulama PSNR  33.46 dB  lr 2.6e-04  278 ms/adım  geçen 9.3 dk  kalan ~27.9 dk
+  adım   2400/8000  kayıp 3.904e-04  doğrulama PSNR  34.61 dB  lr 2.4e-04  273 ms/adım  geçen 11.1 dk  kalan ~26.0 dk
+  adım   2800/8000  kayıp 2.777e-04  doğrulama PSNR  35.31 dB  lr 2.2e-04  273 ms/adım  geçen 13.0 dk  kalan ~24.1 dk
+  adım   3200/8000  kayıp 2.370e-04  doğrulama PSNR  35.64 dB  lr 2.0e-04  293 ms/adım  geçen 14.9 dk  kalan ~22.4 dk
+  adım   3600/8000  kayıp 2.290e-04  doğrulama PSNR  35.46 dB  lr 1.8e-04  319 ms/adım  geçen 17.0 dk  kalan ~20.8 dk
+  adım   4000/8000  kayıp 2.287e-04  doğrulama PSNR  35.55 dB  lr 1.6e-04  294 ms/adım  geçen 19.1 dk  kalan ~19.1 dk
+  adım   4400/8000  kayıp 2.216e-04  doğrulama PSNR  35.76 dB  lr 1.3e-04  322 ms/adım  geçen 21.2 dk  kalan ~17.3 dk
+  adım   4800/8000  kayıp 2.001e-04  doğrulama PSNR  35.81 dB  lr 1.1e-04  318 ms/adım  geçen 23.3 dk  kalan ~15.5 dk
+  adım   5200/8000  kayıp 2.097e-04  doğrulama PSNR  36.05 dB  lr 8.9e-05  279 ms/adım  geçen 25.4 dk  kalan ~13.7 dk
+  adım   5600/8000  kayıp 1.963e-04  doğrulama PSNR  35.73 dB  lr 7.0e-05  280 ms/adım  geçen 27.4 dk  kalan ~11.7 dk
+  adım   6000/8000  kayıp 1.887e-04  doğrulama PSNR  35.92 dB  lr 5.2e-05  284 ms/adım  geçen 29.3 dk  kalan ~9.8 dk
+  adım   6400/8000  kayıp 1.821e-04  doğrulama PSNR  36.28 dB  lr 3.8e-05  296 ms/adım  geçen 31.4 dk  kalan ~7.8 dk
+  adım   6800/8000  kayıp 1.831e-04  doğrulama PSNR  36.29 dB  lr 2.6e-05  278 ms/adım  geçen 33.4 dk  kalan ~5.9 dk
+  adım   7200/8000  kayıp 1.822e-04  doğrulama PSNR  36.18 dB  lr 1.7e-05  282 ms/adım  geçen 35.2 dk  kalan ~3.9 dk
+  adım   7600/8000  kayıp 1.885e-04  doğrulama PSNR  36.13 dB  lr 1.2e-05  292 ms/adım  geçen 37.2 dk  kalan ~2.0 dk
+  adım   8000/8000  kayıp 1.720e-04  doğrulama PSNR  36.34 dB  lr 1.0e-05  271 ms/adım  geçen 39.1 dk  kalan ~0.0 dk
+[PG_d17_s0] bitti: son doğrulama PSNR 36.34 dB (girdi 27.54 dB), 288.4 ms/adım, toplam 39.1 dk
+2026-12-07 19:03:31 Bitti: PG d17 s0
+2026-12-07 19:03:31 Başlıyor: GC d17 s0
+[GC_d17_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.1 sn
+  adım    400/8000  kayıp 1.293e-03  doğrulama PSNR  31.54 dB  lr 3.0e-04  272 ms/adım  geçen 1.8 dk  kalan ~34.8 dk
+  adım    800/8000  kayıp 9.517e-04  doğrulama PSNR  31.94 dB  lr 2.9e-04  271 ms/adım  geçen 3.7 dk  kalan ~33.2 dk
+  adım   1200/8000  kayıp 6.091e-04  doğrulama PSNR  34.35 dB  lr 2.8e-04  271 ms/adım  geçen 5.5 dk  kalan ~31.3 dk
+  adım   1600/8000  kayıp 4.946e-04  doğrulama PSNR  34.80 dB  lr 2.7e-04  273 ms/adım  geçen 7.4 dk  kalan ~29.4 dk
+  adım   2000/8000  kayıp 4.457e-04  doğrulama PSNR  35.66 dB  lr 2.6e-04  267 ms/adım  geçen 9.2 dk  kalan ~27.5 dk
+  adım   2400/8000  kayıp 3.896e-04  doğrulama PSNR  35.89 dB  lr 2.4e-04  297 ms/adım  geçen 11.0 dk  kalan ~25.7 dk
+  adım   2800/8000  kayıp 3.908e-04  doğrulama PSNR  36.13 dB  lr 2.2e-04  272 ms/adım  geçen 12.9 dk  kalan ~24.0 dk
+  adım   3200/8000  kayıp 3.443e-04  doğrulama PSNR  36.80 dB  lr 2.0e-04  270 ms/adım  geçen 14.7 dk  kalan ~22.1 dk
+  adım   3600/8000  kayıp 3.291e-04  doğrulama PSNR  35.59 dB  lr 1.8e-04  271 ms/adım  geçen 16.6 dk  kalan ~20.3 dk
+  adım   4000/8000  kayıp 3.367e-04  doğrulama PSNR  36.40 dB  lr 1.6e-04  295 ms/adım  geçen 18.5 dk  kalan ~18.5 dk
+  adım   4400/8000  kayıp 3.320e-04  doğrulama PSNR  36.86 dB  lr 1.3e-04  288 ms/adım  geçen 20.5 dk  kalan ~16.7 dk
+  adım   4800/8000  kayıp 3.027e-04  doğrulama PSNR  36.37 dB  lr 1.1e-04  283 ms/adım  geçen 22.3 dk  kalan ~14.9 dk
+  adım   5200/8000  kayıp 3.070e-04  doğrulama PSNR  36.79 dB  lr 8.9e-05  277 ms/adım  geçen 24.2 dk  kalan ~13.0 dk
+  adım   5600/8000  kayıp 3.021e-04  doğrulama PSNR  36.62 dB  lr 7.0e-05  279 ms/adım  geçen 26.1 dk  kalan ~11.2 dk
+  adım   6000/8000  kayıp 2.809e-04  doğrulama PSNR  37.12 dB  lr 5.2e-05  284 ms/adım  geçen 28.1 dk  kalan ~9.4 dk
+  adım   6400/8000  kayıp 2.850e-04  doğrulama PSNR  36.44 dB  lr 3.8e-05  279 ms/adım  geçen 30.0 dk  kalan ~7.5 dk
+  adım   6800/8000  kayıp 2.795e-04  doğrulama PSNR  36.69 dB  lr 2.6e-05  291 ms/adım  geçen 32.0 dk  kalan ~5.6 dk
+  adım   7200/8000  kayıp 2.768e-04  doğrulama PSNR  36.70 dB  lr 1.7e-05  285 ms/adım  geçen 33.9 dk  kalan ~3.8 dk
+  adım   7600/8000  kayıp 3.003e-04  doğrulama PSNR  36.83 dB  lr 1.2e-05  271 ms/adım  geçen 35.8 dk  kalan ~1.9 dk
+  adım   8000/8000  kayıp 2.728e-04  doğrulama PSNR  36.85 dB  lr 1.0e-05  301 ms/adım  geçen 37.7 dk  kalan ~0.0 dk
+[GC_d17_s0] bitti: son doğrulama PSNR 36.85 dB (girdi 27.54 dB), 278.4 ms/adım, toplam 37.8 dk
+2026-12-07 19:41:20 Bitti: GC d17 s0
+2026-12-07 19:41:20 Başlıyor: PGC d17 s0
+[PGC_d17_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.2 sn
+  adım    400/8000  kayıp 1.652e-03  doğrulama PSNR  30.93 dB  lr 3.0e-04  282 ms/adım  geçen 1.9 dk  kalan ~35.8 dk
+  adım    800/8000  kayıp 1.196e-03  doğrulama PSNR  32.45 dB  lr 2.9e-04  279 ms/adım  geçen 3.8 dk  kalan ~34.5 dk
+  adım   1200/8000  kayıp 7.545e-04  doğrulama PSNR  34.20 dB  lr 2.8e-04  281 ms/adım  geçen 5.8 dk  kalan ~32.9 dk
+  adım   1600/8000  kayıp 5.833e-04  doğrulama PSNR  34.75 dB  lr 2.7e-04  300 ms/adım  geçen 7.7 dk  kalan ~30.8 dk
+  adım   2000/8000  kayıp 4.733e-04  doğrulama PSNR  35.68 dB  lr 2.6e-04  337 ms/adım  geçen 9.8 dk  kalan ~29.5 dk
+  adım   2400/8000  kayıp 4.160e-04  doğrulama PSNR  35.68 dB  lr 2.4e-04  341 ms/adım  geçen 12.1 dk  kalan ~28.3 dk
+  adım   2800/8000  kayıp 3.805e-04  doğrulama PSNR  36.65 dB  lr 2.2e-04  339 ms/adım  geçen 14.4 dk  kalan ~26.7 dk
+  adım   3200/8000  kayıp 3.373e-04  doğrulama PSNR  36.55 dB  lr 2.0e-04  347 ms/adım  geçen 16.7 dk  kalan ~25.1 dk
+  adım   3600/8000  kayıp 3.107e-04  doğrulama PSNR  36.81 dB  lr 1.8e-04  344 ms/adım  geçen 19.0 dk  kalan ~23.2 dk
+  adım   4000/8000  kayıp 3.118e-04  doğrulama PSNR  36.86 dB  lr 1.6e-04  286 ms/adım  geçen 21.1 dk  kalan ~21.1 dk
+  adım   4400/8000  kayıp 3.071e-04  doğrulama PSNR  37.36 dB  lr 1.3e-04  293 ms/adım  geçen 23.2 dk  kalan ~19.0 dk
+  adım   4800/8000  kayıp 2.832e-04  doğrulama PSNR  37.45 dB  lr 1.1e-04  341 ms/adım  geçen 25.5 dk  kalan ~17.0 dk
+  adım   5200/8000  kayıp 2.876e-04  doğrulama PSNR  37.56 dB  lr 8.9e-05  367 ms/adım  geçen 28.0 dk  kalan ~15.1 dk
+  adım   5600/8000  kayıp 2.796e-04  doğrulama PSNR  37.56 dB  lr 7.0e-05  350 ms/adım  geçen 30.4 dk  kalan ~13.0 dk
+  adım   6000/8000  kayıp 2.578e-04  doğrulama PSNR  37.62 dB  lr 5.2e-05  412 ms/adım  geçen 32.8 dk  kalan ~10.9 dk
+  adım   6400/8000  kayıp 2.555e-04  doğrulama PSNR  37.73 dB  lr 3.8e-05  320 ms/adım  geçen 35.0 dk  kalan ~8.8 dk
+  adım   6800/8000  kayıp 2.561e-04  doğrulama PSNR  37.87 dB  lr 2.6e-05  294 ms/adım  geçen 37.2 dk  kalan ~6.6 dk
+  adım   7200/8000  kayıp 2.578e-04  doğrulama PSNR  37.82 dB  lr 1.7e-05  315 ms/adım  geçen 39.2 dk  kalan ~4.4 dk
+  adım   7600/8000  kayıp 2.631e-04  doğrulama PSNR  37.72 dB  lr 1.2e-05  289 ms/adım  geçen 41.3 dk  kalan ~2.2 dk
+  adım   8000/8000  kayıp 2.439e-04  doğrulama PSNR  37.83 dB  lr 1.0e-05  267 ms/adım  geçen 43.2 dk  kalan ~0.0 dk
+[PGC_d17_s0] bitti: son doğrulama PSNR 37.83 dB (girdi 27.54 dB), 318.4 ms/adım, toplam 43.2 dk
+2026-12-07 20:24:37 Bitti: PGC d17 s0
+2026-12-07 20:24:37 Başlıyor: G d8 s0
+[G_d8_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 3.0 sn
+  adım    400/8000  kayıp 4.073e-04  doğrulama PSNR  33.77 dB  lr 3.0e-04  116 ms/adım  geçen 0.8 dk  kalan ~14.3 dk
+  adım    800/8000  kayıp 3.281e-04  doğrulama PSNR  34.95 dB  lr 2.9e-04  116 ms/adım  geçen 1.5 dk  kalan ~13.9 dk
+  adım   1200/8000  kayıp 2.860e-04  doğrulama PSNR  35.10 dB  lr 2.8e-04  117 ms/adım  geçen 2.3 dk  kalan ~13.2 dk
+  adım   1600/8000  kayıp 2.503e-04  doğrulama PSNR  34.96 dB  lr 2.7e-04  117 ms/adım  geçen 3.1 dk  kalan ~12.5 dk
+  adım   2000/8000  kayıp 2.257e-04  doğrulama PSNR  35.30 dB  lr 2.6e-04  118 ms/adım  geçen 3.9 dk  kalan ~11.7 dk
+  adım   2400/8000  kayıp 2.213e-04  doğrulama PSNR  34.92 dB  lr 2.4e-04  125 ms/adım  geçen 4.7 dk  kalan ~11.0 dk
+  adım   2800/8000  kayıp 2.290e-04  doğrulama PSNR  35.67 dB  lr 2.2e-04  121 ms/adım  geçen 5.6 dk  kalan ~10.3 dk
+  adım   3200/8000  kayıp 2.023e-04  doğrulama PSNR  35.74 dB  lr 2.0e-04  123 ms/adım  geçen 6.4 dk  kalan ~9.6 dk
+  adım   3600/8000  kayıp 2.008e-04  doğrulama PSNR  35.08 dB  lr 1.8e-04  134 ms/adım  geçen 7.3 dk  kalan ~8.9 dk
+  adım   4000/8000  kayıp 2.073e-04  doğrulama PSNR  35.55 dB  lr 1.6e-04  130 ms/adım  geçen 8.1 dk  kalan ~8.1 dk
+  adım   4400/8000  kayıp 2.102e-04  doğrulama PSNR  35.81 dB  lr 1.3e-04  123 ms/adım  geçen 9.1 dk  kalan ~7.4 dk
+  adım   4800/8000  kayıp 1.811e-04  doğrulama PSNR  34.78 dB  lr 1.1e-04  126 ms/adım  geçen 9.9 dk  kalan ~6.6 dk
+  adım   5200/8000  kayıp 1.966e-04  doğrulama PSNR  35.84 dB  lr 8.9e-05  120 ms/adım  geçen 10.7 dk  kalan ~5.8 dk
+  adım   5600/8000  kayıp 1.887e-04  doğrulama PSNR  35.42 dB  lr 7.0e-05  110 ms/adım  geçen 11.5 dk  kalan ~4.9 dk
+  adım   6000/8000  kayıp 1.776e-04  doğrulama PSNR  35.64 dB  lr 5.2e-05  126 ms/adım  geçen 12.3 dk  kalan ~4.1 dk
+  adım   6400/8000  kayıp 1.712e-04  doğrulama PSNR  35.64 dB  lr 3.8e-05  125 ms/adım  geçen 13.1 dk  kalan ~3.3 dk
+  adım   6800/8000  kayıp 1.757e-04  doğrulama PSNR  35.67 dB  lr 2.6e-05  118 ms/adım  geçen 14.0 dk  kalan ~2.5 dk
+  adım   7200/8000  kayıp 1.742e-04  doğrulama PSNR  35.58 dB  lr 1.7e-05  126 ms/adım  geçen 14.8 dk  kalan ~1.6 dk
+  adım   7600/8000  kayıp 1.813e-04  doğrulama PSNR  35.53 dB  lr 1.2e-05  142 ms/adım  geçen 15.6 dk  kalan ~0.8 dk
+  adım   8000/8000  kayıp 1.664e-04  doğrulama PSNR  35.66 dB  lr 1.0e-05  119 ms/adım  geçen 16.4 dk  kalan ~0.0 dk
+[G_d8_s0] bitti: son doğrulama PSNR 35.66 dB (girdi 27.54 dB), 121.2 ms/adım, toplam 16.5 dk
+2026-12-07 20:41:09 Bitti: G d8 s0
+2026-12-07 20:41:09 Başlıyor: Gercek d8 s0
+[Gercek_d8_s0] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 3.0 sn
+  adım    400/8000  kayıp 5.973e-04  doğrulama PSNR  35.39 dB  lr 3.0e-04  115 ms/adım  geçen 0.8 dk  kalan ~15.4 dk
+  adım    800/8000  kayıp 5.017e-04  doğrulama PSNR  35.50 dB  lr 2.9e-04  116 ms/adım  geçen 1.6 dk  kalan ~14.3 dk
+  adım   1200/8000  kayıp 4.682e-04  doğrulama PSNR  36.52 dB  lr 2.8e-04  118 ms/adım  geçen 2.4 dk  kalan ~13.5 dk
+  adım   1600/8000  kayıp 4.047e-04  doğrulama PSNR  36.67 dB  lr 2.7e-04  124 ms/adım  geçen 3.2 dk  kalan ~12.8 dk
+  adım   2000/8000  kayıp 3.599e-04  doğrulama PSNR  37.08 dB  lr 2.6e-04  116 ms/adım  geçen 4.0 dk  kalan ~12.1 dk
+  adım   2400/8000  kayıp 3.345e-04  doğrulama PSNR  37.54 dB  lr 2.4e-04  114 ms/adım  geçen 4.8 dk  kalan ~11.2 dk
+  adım   2800/8000  kayıp 3.550e-04  doğrulama PSNR  37.62 dB  lr 2.2e-04  121 ms/adım  geçen 5.6 dk  kalan ~10.4 dk
+  adım   3200/8000  kayıp 3.249e-04  doğrulama PSNR  37.57 dB  lr 2.0e-04  114 ms/adım  geçen 6.4 dk  kalan ~9.5 dk
+  adım   3600/8000  kayıp 3.131e-04  doğrulama PSNR  37.32 dB  lr 1.8e-04  111 ms/adım  geçen 7.1 dk  kalan ~8.7 dk
+  adım   4000/8000  kayıp 3.199e-04  doğrulama PSNR  37.40 dB  lr 1.6e-04  112 ms/adım  geçen 7.9 dk  kalan ~7.9 dk
+  adım   4400/8000  kayıp 3.184e-04  doğrulama PSNR  37.59 dB  lr 1.3e-04  114 ms/adım  geçen 8.7 dk  kalan ~7.1 dk
+  adım   4800/8000  kayıp 2.831e-04  doğrulama PSNR  38.02 dB  lr 1.1e-04  118 ms/adım  geçen 9.5 dk  kalan ~6.3 dk
+  adım   5200/8000  kayıp 2.955e-04  doğrulama PSNR  38.01 dB  lr 8.9e-05  116 ms/adım  geçen 10.3 dk  kalan ~5.5 dk
+  adım   5600/8000  kayıp 3.006e-04  doğrulama PSNR  37.82 dB  lr 7.0e-05  118 ms/adım  geçen 11.1 dk  kalan ~4.7 dk
+  adım   6000/8000  kayıp 2.721e-04  doğrulama PSNR  38.05 dB  lr 5.2e-05  123 ms/adım  geçen 11.8 dk  kalan ~3.9 dk
+  adım   6400/8000  kayıp 2.722e-04  doğrulama PSNR  38.16 dB  lr 3.8e-05  124 ms/adım  geçen 12.7 dk  kalan ~3.2 dk
+  adım   6800/8000  kayıp 2.796e-04  doğrulama PSNR  38.22 dB  lr 2.6e-05  124 ms/adım  geçen 13.5 dk  kalan ~2.4 dk
+  adım   7200/8000  kayıp 2.782e-04  doğrulama PSNR  38.17 dB  lr 1.7e-05  117 ms/adım  geçen 14.3 dk  kalan ~1.6 dk
+  adım   7600/8000  kayıp 2.869e-04  doğrulama PSNR  38.26 dB  lr 1.2e-05  111 ms/adım  geçen 15.0 dk  kalan ~0.8 dk
+  adım   8000/8000  kayıp 2.648e-04  doğrulama PSNR  38.29 dB  lr 1.0e-05  110 ms/adım  geçen 15.8 dk  kalan ~0.0 dk
+[Gercek_d8_s0] bitti: son doğrulama PSNR 38.29 dB (girdi 27.54 dB), 116.6 ms/adım, toplam 15.8 dk
+2026-12-07 20:57:04 Bitti: Gercek d8 s0
+2026-12-07 20:57:04 Başlıyor: G d17 s1
+[G_d17_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.6 sn
+  adım    400/8000  kayıp 2.562e-03  doğrulama PSNR  29.03 dB  lr 3.0e-04  260 ms/adım  geçen 1.8 dk  kalan ~33.5 dk
+  adım    800/8000  kayıp 1.453e-03  doğrulama PSNR  30.39 dB  lr 2.9e-04  264 ms/adım  geçen 3.5 dk  kalan ~31.9 dk
+  adım   1200/8000  kayıp 4.758e-04  doğrulama PSNR  32.13 dB  lr 2.8e-04  261 ms/adım  geçen 5.3 dk  kalan ~30.1 dk
+  adım   1600/8000  kayıp 4.222e-04  doğrulama PSNR  32.86 dB  lr 2.7e-04  272 ms/adım  geçen 7.2 dk  kalan ~28.8 dk
+  adım   2000/8000  kayıp 3.521e-04  doğrulama PSNR  34.06 dB  lr 2.6e-04  260 ms/adım  geçen 9.0 dk  kalan ~27.0 dk
+  adım   2400/8000  kayıp 2.865e-04  doğrulama PSNR  34.27 dB  lr 2.4e-04  260 ms/adım  geçen 10.8 dk  kalan ~25.1 dk
+  adım   2800/8000  kayıp 2.866e-04  doğrulama PSNR  33.76 dB  lr 2.2e-04  259 ms/adım  geçen 12.5 dk  kalan ~23.3 dk
+  adım   3200/8000  kayıp 2.473e-04  doğrulama PSNR  35.03 dB  lr 2.0e-04  262 ms/adım  geçen 14.3 dk  kalan ~21.4 dk
+  adım   3600/8000  kayıp 2.579e-04  doğrulama PSNR  34.08 dB  lr 1.8e-04  261 ms/adım  geçen 16.0 dk  kalan ~19.6 dk
+  adım   4000/8000  kayıp 2.230e-04  doğrulama PSNR  34.49 dB  lr 1.6e-04  261 ms/adım  geçen 17.8 dk  kalan ~17.8 dk
+  adım   4400/8000  kayıp 2.140e-04  doğrulama PSNR  35.31 dB  lr 1.3e-04  264 ms/adım  geçen 19.6 dk  kalan ~16.0 dk
+  adım   4800/8000  kayıp 2.221e-04  doğrulama PSNR  34.70 dB  lr 1.1e-04  261 ms/adım  geçen 21.4 dk  kalan ~14.3 dk
+  adım   5200/8000  kayıp 2.025e-04  doğrulama PSNR  34.77 dB  lr 8.9e-05  260 ms/adım  geçen 23.2 dk  kalan ~12.5 dk
+  adım   5600/8000  kayıp 1.943e-04  doğrulama PSNR  35.05 dB  lr 7.0e-05  263 ms/adım  geçen 24.9 dk  kalan ~10.7 dk
+  adım   6000/8000  kayıp 1.834e-04  doğrulama PSNR  34.89 dB  lr 5.2e-05  261 ms/adım  geçen 26.7 dk  kalan ~8.9 dk
+  adım   6400/8000  kayıp 1.895e-04  doğrulama PSNR  35.41 dB  lr 3.8e-05  262 ms/adım  geçen 28.5 dk  kalan ~7.1 dk
+  adım   6800/8000  kayıp 1.787e-04  doğrulama PSNR  35.04 dB  lr 2.6e-05  266 ms/adım  geçen 30.3 dk  kalan ~5.3 dk
+  adım   7200/8000  kayıp 1.839e-04  doğrulama PSNR  35.13 dB  lr 1.7e-05  262 ms/adım  geçen 32.0 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 1.763e-04  doğrulama PSNR  35.13 dB  lr 1.2e-05  262 ms/adım  geçen 33.8 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 1.783e-04  doğrulama PSNR  35.03 dB  lr 1.0e-05  264 ms/adım  geçen 35.6 dk  kalan ~0.0 dk
+[G_d17_s1] bitti: son doğrulama PSNR 35.03 dB (girdi 27.54 dB), 262.6 ms/adım, toplam 35.7 dk
+2026-12-07 21:32:47 Bitti: G d17 s1
+2026-12-07 21:32:47 Başlıyor: Gercek d17 s1
+[Gercek_d17_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.0 sn
+  adım    400/8000  kayıp 9.847e-04  doğrulama PSNR  32.98 dB  lr 3.0e-04  265 ms/adım  geçen 1.8 dk  kalan ~33.5 dk
+  adım    800/8000  kayıp 5.917e-04  doğrulama PSNR  34.59 dB  lr 2.9e-04  262 ms/adım  geçen 3.5 dk  kalan ~31.9 dk
+  adım   1200/8000  kayıp 4.832e-04  doğrulama PSNR  35.92 dB  lr 2.8e-04  263 ms/adım  geçen 5.3 dk  kalan ~30.2 dk
+  adım   1600/8000  kayıp 5.792e-04  doğrulama PSNR  35.18 dB  lr 2.7e-04  263 ms/adım  geçen 7.1 dk  kalan ~28.4 dk
+  adım   2000/8000  kayıp 4.257e-04  doğrulama PSNR  36.67 dB  lr 2.6e-04  262 ms/adım  geçen 8.9 dk  kalan ~26.7 dk
+  adım   2400/8000  kayıp 4.276e-04  doğrulama PSNR  36.23 dB  lr 2.4e-04  264 ms/adım  geçen 10.7 dk  kalan ~24.9 dk
+  adım   2800/8000  kayıp 4.021e-04  doğrulama PSNR  36.58 dB  lr 2.2e-04  263 ms/adım  geçen 12.5 dk  kalan ~23.2 dk
+  adım   3200/8000  kayıp 3.969e-04  doğrulama PSNR  36.81 dB  lr 2.0e-04  265 ms/adım  geçen 14.3 dk  kalan ~21.4 dk
+  adım   3600/8000  kayıp 4.023e-04  doğrulama PSNR  36.99 dB  lr 1.8e-04  264 ms/adım  geçen 16.0 dk  kalan ~19.6 dk
+  adım   4000/8000  kayıp 3.548e-04  doğrulama PSNR  36.91 dB  lr 1.6e-04  264 ms/adım  geçen 17.8 dk  kalan ~17.8 dk
+  adım   4400/8000  kayıp 3.517e-04  doğrulama PSNR  37.21 dB  lr 1.3e-04  263 ms/adım  geçen 19.6 dk  kalan ~16.1 dk
+  adım   4800/8000  kayıp 3.526e-04  doğrulama PSNR  37.20 dB  lr 1.1e-04  264 ms/adım  geçen 21.4 dk  kalan ~14.3 dk
+  adım   5200/8000  kayıp 3.366e-04  doğrulama PSNR  37.47 dB  lr 8.9e-05  265 ms/adım  geçen 23.2 dk  kalan ~12.5 dk
+  adım   5600/8000  kayıp 3.344e-04  doğrulama PSNR  37.56 dB  lr 7.0e-05  264 ms/adım  geçen 25.0 dk  kalan ~10.7 dk
+  adım   6000/8000  kayıp 3.132e-04  doğrulama PSNR  37.26 dB  lr 5.2e-05  265 ms/adım  geçen 26.8 dk  kalan ~8.9 dk
+  adım   6400/8000  kayıp 3.318e-04  doğrulama PSNR  37.71 dB  lr 3.8e-05  267 ms/adım  geçen 28.6 dk  kalan ~7.2 dk
+  adım   6800/8000  kayıp 3.059e-04  doğrulama PSNR  37.79 dB  lr 2.6e-05  268 ms/adım  geçen 30.4 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 3.123e-04  doğrulama PSNR  37.71 dB  lr 1.7e-05  265 ms/adım  geçen 32.2 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 3.091e-04  doğrulama PSNR  37.81 dB  lr 1.2e-05  284 ms/adım  geçen 34.0 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 3.067e-04  doğrulama PSNR  37.74 dB  lr 1.0e-05  270 ms/adım  geçen 35.9 dk  kalan ~0.0 dk
+[Gercek_d17_s1] bitti: son doğrulama PSNR 37.74 dB (girdi 27.54 dB), 264.8 ms/adım, toplam 35.9 dk
+2026-12-07 22:08:47 Bitti: Gercek d17 s1
+2026-12-07 22:08:47 Başlıyor: PG d17 s1
+[PG_d17_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.1 sn
+  adım    400/8000  kayıp 1.171e-03  doğrulama PSNR  31.54 dB  lr 3.0e-04  287 ms/adım  geçen 1.9 dk  kalan ~36.5 dk
+  adım    800/8000  kayıp 9.505e-04  doğrulama PSNR  32.40 dB  lr 2.9e-04  268 ms/adım  geçen 3.7 dk  kalan ~33.6 dk
+  adım   1200/8000  kayıp 8.331e-04  doğrulama PSNR  32.72 dB  lr 2.8e-04  266 ms/adım  geçen 5.5 dk  kalan ~31.4 dk
+  adım   1600/8000  kayıp 8.697e-04  doğrulama PSNR  32.55 dB  lr 2.7e-04  268 ms/adım  geçen 7.4 dk  kalan ~29.4 dk
+  adım   2000/8000  kayıp 7.686e-04  doğrulama PSNR  33.29 dB  lr 2.6e-04  267 ms/adım  geçen 9.2 dk  kalan ~27.5 dk
+  adım   2400/8000  kayıp 4.174e-04  doğrulama PSNR  34.53 dB  lr 2.4e-04  266 ms/adım  geçen 11.0 dk  kalan ~25.6 dk
+  adım   2800/8000  kayıp 2.811e-04  doğrulama PSNR  35.08 dB  lr 2.2e-04  266 ms/adım  geçen 12.8 dk  kalan ~23.7 dk
+  adım   3200/8000  kayıp 2.788e-04  doğrulama PSNR  34.97 dB  lr 2.0e-04  267 ms/adım  geçen 14.6 dk  kalan ~21.9 dk
+  adım   3600/8000  kayıp 2.548e-04  doğrulama PSNR  34.92 dB  lr 1.8e-04  266 ms/adım  geçen 16.4 dk  kalan ~20.0 dk
+  adım   4000/8000  kayıp 2.295e-04  doğrulama PSNR  35.10 dB  lr 1.6e-04  269 ms/adım  geçen 18.2 dk  kalan ~18.2 dk
+  adım   4400/8000  kayıp 2.070e-04  doğrulama PSNR  35.85 dB  lr 1.3e-04  267 ms/adım  geçen 20.0 dk  kalan ~16.4 dk
+  adım   4800/8000  kayıp 1.977e-04  doğrulama PSNR  35.45 dB  lr 1.1e-04  267 ms/adım  geçen 21.8 dk  kalan ~14.5 dk
+  adım   5200/8000  kayıp 1.947e-04  doğrulama PSNR  35.37 dB  lr 8.9e-05  266 ms/adım  geçen 23.6 dk  kalan ~12.7 dk
+  adım   5600/8000  kayıp 1.879e-04  doğrulama PSNR  34.80 dB  lr 7.0e-05  267 ms/adım  geçen 25.4 dk  kalan ~10.9 dk
+  adım   6000/8000  kayıp 1.761e-04  doğrulama PSNR  35.86 dB  lr 5.2e-05  268 ms/adım  geçen 27.2 dk  kalan ~9.1 dk
+  adım   6400/8000  kayıp 1.719e-04  doğrulama PSNR  35.88 dB  lr 3.8e-05  266 ms/adım  geçen 29.0 dk  kalan ~7.3 dk
+  adım   6800/8000  kayıp 1.722e-04  doğrulama PSNR  35.52 dB  lr 2.6e-05  267 ms/adım  geçen 30.8 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 1.693e-04  doğrulama PSNR  35.74 dB  lr 1.7e-05  267 ms/adım  geçen 32.7 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 1.669e-04  doğrulama PSNR  35.77 dB  lr 1.2e-05  267 ms/adım  geçen 34.5 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 1.641e-04  doğrulama PSNR  35.74 dB  lr 1.0e-05  267 ms/adım  geçen 36.3 dk  kalan ~0.0 dk
+[PG_d17_s1] bitti: son doğrulama PSNR 35.74 dB (girdi 27.54 dB), 267.8 ms/adım, toplam 36.3 dk
+2026-12-07 22:45:11 Bitti: PG d17 s1
+2026-12-07 22:45:11 Başlıyor: GC d17 s1
+[GC_d17_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.0 sn
+  adım    400/8000  kayıp 1.337e-03  doğrulama PSNR  31.79 dB  lr 3.0e-04  267 ms/adım  geçen 1.8 dk  kalan ~34.0 dk
+  adım    800/8000  kayıp 9.605e-04  doğrulama PSNR  32.33 dB  lr 2.9e-04  265 ms/adım  geçen 3.6 dk  kalan ~32.3 dk
+  adım   1200/8000  kayıp 5.876e-04  doğrulama PSNR  34.52 dB  lr 2.8e-04  265 ms/adım  geçen 5.4 dk  kalan ~30.5 dk
+  adım   1600/8000  kayıp 5.994e-04  doğrulama PSNR  34.50 dB  lr 2.7e-04  264 ms/adım  geçen 7.2 dk  kalan ~28.8 dk
+  adım   2000/8000  kayıp 4.449e-04  doğrulama PSNR  35.30 dB  lr 2.6e-04  266 ms/adım  geçen 9.0 dk  kalan ~27.0 dk
+  adım   2400/8000  kayıp 3.933e-04  doğrulama PSNR  35.50 dB  lr 2.4e-04  265 ms/adım  geçen 10.8 dk  kalan ~25.2 dk
+  adım   2800/8000  kayıp 3.796e-04  doğrulama PSNR  35.59 dB  lr 2.2e-04  264 ms/adım  geçen 12.6 dk  kalan ~23.4 dk
+  adım   3200/8000  kayıp 3.705e-04  doğrulama PSNR  36.39 dB  lr 2.0e-04  265 ms/adım  geçen 14.4 dk  kalan ~21.6 dk
+  adım   3600/8000  kayıp 3.704e-04  doğrulama PSNR  35.22 dB  lr 1.8e-04  266 ms/adım  geçen 16.2 dk  kalan ~19.8 dk
+  adım   4000/8000  kayıp 3.270e-04  doğrulama PSNR  36.48 dB  lr 1.6e-04  264 ms/adım  geçen 18.0 dk  kalan ~18.0 dk
+  adım   4400/8000  kayıp 3.273e-04  doğrulama PSNR  36.47 dB  lr 1.3e-04  265 ms/adım  geçen 19.8 dk  kalan ~16.2 dk
+  adım   4800/8000  kayıp 3.209e-04  doğrulama PSNR  36.07 dB  lr 1.1e-04  266 ms/adım  geçen 21.6 dk  kalan ~14.4 dk
+  adım   5200/8000  kayıp 3.127e-04  doğrulama PSNR  36.38 dB  lr 8.9e-05  266 ms/adım  geçen 23.4 dk  kalan ~12.6 dk
+  adım   5600/8000  kayıp 2.991e-04  doğrulama PSNR  35.98 dB  lr 7.0e-05  265 ms/adım  geçen 25.2 dk  kalan ~10.8 dk
+  adım   6000/8000  kayıp 2.890e-04  doğrulama PSNR  36.52 dB  lr 5.2e-05  265 ms/adım  geçen 27.0 dk  kalan ~9.0 dk
+  adım   6400/8000  kayıp 3.011e-04  doğrulama PSNR  36.73 dB  lr 3.8e-05  266 ms/adım  geçen 28.8 dk  kalan ~7.2 dk
+  adım   6800/8000  kayıp 2.923e-04  doğrulama PSNR  36.81 dB  lr 2.6e-05  265 ms/adım  geçen 30.6 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 2.911e-04  doğrulama PSNR  36.93 dB  lr 1.7e-05  264 ms/adım  geçen 32.4 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 2.772e-04  doğrulama PSNR  36.87 dB  lr 1.2e-05  265 ms/adım  geçen 34.2 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 2.884e-04  doğrulama PSNR  36.89 dB  lr 1.0e-05  266 ms/adım  geçen 36.0 dk  kalan ~0.0 dk
+[GC_d17_s1] bitti: son doğrulama PSNR 36.89 dB (girdi 27.54 dB), 265.4 ms/adım, toplam 36.0 dk
+2026-12-07 23:21:15 Bitti: GC d17 s1
+2026-12-07 23:21:15 Başlıyor: PGC d17 s1
+[PGC_d17_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 2.6 sn
+  adım    400/8000  kayıp 1.355e-03  doğrulama PSNR  31.95 dB  lr 3.0e-04  267 ms/adım  geçen 1.8 dk  kalan ~34.1 dk
+  adım    800/8000  kayıp 6.918e-04  doğrulama PSNR  32.93 dB  lr 2.9e-04  266 ms/adım  geçen 3.6 dk  kalan ~32.4 dk
+  adım   1200/8000  kayıp 4.787e-04  doğrulama PSNR  35.02 dB  lr 2.8e-04  268 ms/adım  geçen 5.4 dk  kalan ~30.6 dk
+  adım   1600/8000  kayıp 5.816e-04  doğrulama PSNR  34.17 dB  lr 2.7e-04  266 ms/adım  geçen 7.2 dk  kalan ~28.8 dk
+  adım   2000/8000  kayıp 4.007e-04  doğrulama PSNR  36.57 dB  lr 2.6e-04  267 ms/adım  geçen 9.0 dk  kalan ~27.0 dk
+  adım   2400/8000  kayıp 3.589e-04  doğrulama PSNR  36.46 dB  lr 2.4e-04  267 ms/adım  geçen 10.8 dk  kalan ~25.2 dk
+  adım   2800/8000  kayıp 3.351e-04  doğrulama PSNR  36.24 dB  lr 2.2e-04  266 ms/adım  geçen 12.6 dk  kalan ~23.4 dk
+  adım   3200/8000  kayıp 3.154e-04  doğrulama PSNR  36.63 dB  lr 2.0e-04  268 ms/adım  geçen 14.4 dk  kalan ~21.6 dk
+  adım   3600/8000  kayıp 3.211e-04  doğrulama PSNR  36.25 dB  lr 1.8e-04  266 ms/adım  geçen 16.2 dk  kalan ~19.8 dk
+  adım   4000/8000  kayıp 2.948e-04  doğrulama PSNR  36.81 dB  lr 1.6e-04  267 ms/adım  geçen 18.0 dk  kalan ~18.0 dk
+  adım   4400/8000  kayıp 2.904e-04  doğrulama PSNR  36.44 dB  lr 1.3e-04  267 ms/adım  geçen 19.8 dk  kalan ~16.2 dk
+  adım   4800/8000  kayıp 2.812e-04  doğrulama PSNR  37.43 dB  lr 1.1e-04  265 ms/adım  geçen 21.7 dk  kalan ~14.4 dk
+  adım   5200/8000  kayıp 2.675e-04  doğrulama PSNR  37.06 dB  lr 8.9e-05  268 ms/adım  geçen 23.5 dk  kalan ~12.6 dk
+  adım   5600/8000  kayıp 2.624e-04  doğrulama PSNR  37.59 dB  lr 7.0e-05  267 ms/adım  geçen 25.3 dk  kalan ~10.8 dk
+  adım   6000/8000  kayıp 2.488e-04  doğrulama PSNR  37.86 dB  lr 5.2e-05  266 ms/adım  geçen 27.1 dk  kalan ~9.0 dk
+  adım   6400/8000  kayıp 2.571e-04  doğrulama PSNR  37.96 dB  lr 3.8e-05  268 ms/adım  geçen 28.9 dk  kalan ~7.2 dk
+  adım   6800/8000  kayıp 2.455e-04  doğrulama PSNR  37.91 dB  lr 2.6e-05  267 ms/adım  geçen 30.7 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 2.448e-04  doğrulama PSNR  37.81 dB  lr 1.7e-05  266 ms/adım  geçen 32.5 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 2.379e-04  doğrulama PSNR  38.07 dB  lr 1.2e-05  267 ms/adım  geçen 34.3 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 2.466e-04  doğrulama PSNR  38.00 dB  lr 1.0e-05  269 ms/adım  geçen 36.1 dk  kalan ~0.0 dk
+[PGC_d17_s1] bitti: son doğrulama PSNR 38.00 dB (girdi 27.54 dB), 266.7 ms/adım, toplam 36.2 dk
+2026-12-07 23:57:28 Bitti: PGC d17 s1
+2026-12-07 23:57:28 Başlıyor: G d8 s1
+[G_d8_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 2.6 sn
+  adım    400/8000  kayıp 4.244e-04  doğrulama PSNR  34.32 dB  lr 3.0e-04  114 ms/adım  geçen 0.7 dk  kalan ~14.2 dk
+  adım    800/8000  kayıp 3.054e-04  doğrulama PSNR  34.89 dB  lr 2.9e-04  112 ms/adım  geçen 1.5 dk  kalan ~13.6 dk
+  adım   1200/8000  kayıp 2.566e-04  doğrulama PSNR  35.32 dB  lr 2.8e-04  113 ms/adım  geçen 2.3 dk  kalan ~12.9 dk
+  adım   1600/8000  kayıp 2.601e-04  doğrulama PSNR  35.09 dB  lr 2.7e-04  112 ms/adım  geçen 3.1 dk  kalan ~12.2 dk
+  adım   2000/8000  kayıp 2.480e-04  doğrulama PSNR  34.75 dB  lr 2.6e-04  113 ms/adım  geçen 3.8 dk  kalan ~11.4 dk
+  adım   2400/8000  kayıp 2.117e-04  doğrulama PSNR  35.59 dB  lr 2.4e-04  112 ms/adım  geçen 4.6 dk  kalan ~10.7 dk
+  adım   2800/8000  kayıp 2.135e-04  doğrulama PSNR  34.61 dB  lr 2.2e-04  112 ms/adım  geçen 5.3 dk  kalan ~9.9 dk
+  adım   3200/8000  kayıp 2.046e-04  doğrulama PSNR  35.17 dB  lr 2.0e-04  112 ms/adım  geçen 6.1 dk  kalan ~9.1 dk
+  adım   3600/8000  kayıp 2.160e-04  doğrulama PSNR  35.30 dB  lr 1.8e-04  112 ms/adım  geçen 6.9 dk  kalan ~8.4 dk
+  adım   4000/8000  kayıp 2.087e-04  doğrulama PSNR  34.98 dB  lr 1.6e-04  112 ms/adım  geçen 7.6 dk  kalan ~7.6 dk
+  adım   4400/8000  kayıp 2.009e-04  doğrulama PSNR  35.58 dB  lr 1.3e-04  112 ms/adım  geçen 8.4 dk  kalan ~6.9 dk
+  adım   4800/8000  kayıp 1.816e-04  doğrulama PSNR  35.35 dB  lr 1.1e-04  113 ms/adım  geçen 9.1 dk  kalan ~6.1 dk
+  adım   5200/8000  kayıp 1.857e-04  doğrulama PSNR  35.28 dB  lr 8.9e-05  113 ms/adım  geçen 9.9 dk  kalan ~5.3 dk
+  adım   5600/8000  kayıp 1.783e-04  doğrulama PSNR  35.35 dB  lr 7.0e-05  111 ms/adım  geçen 10.7 dk  kalan ~4.6 dk
+  adım   6000/8000  kayıp 1.715e-04  doğrulama PSNR  35.50 dB  lr 5.2e-05  112 ms/adım  geçen 11.4 dk  kalan ~3.8 dk
+  adım   6400/8000  kayıp 1.717e-04  doğrulama PSNR  35.80 dB  lr 3.8e-05  111 ms/adım  geçen 12.2 dk  kalan ~3.0 dk
+  adım   6800/8000  kayıp 1.683e-04  doğrulama PSNR  35.66 dB  lr 2.6e-05  112 ms/adım  geçen 12.9 dk  kalan ~2.3 dk
+  adım   7200/8000  kayıp 1.746e-04  doğrulama PSNR  35.60 dB  lr 1.7e-05  112 ms/adım  geçen 13.7 dk  kalan ~1.5 dk
+  adım   7600/8000  kayıp 1.648e-04  doğrulama PSNR  35.64 dB  lr 1.2e-05  112 ms/adım  geçen 14.4 dk  kalan ~0.8 dk
+  adım   8000/8000  kayıp 1.666e-04  doğrulama PSNR  35.54 dB  lr 1.0e-05  111 ms/adım  geçen 15.2 dk  kalan ~0.0 dk
+[G_d8_s1] bitti: son doğrulama PSNR 35.54 dB (girdi 27.54 dB), 112.2 ms/adım, toplam 15.3 dk
+2026-12-08 00:12:47 Bitti: G d8 s1
+2026-12-08 00:12:47 Başlıyor: Gercek d8 s1
+[Gercek_d8_s1] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 2.5 sn
+  adım    400/8000  kayıp 6.481e-04  doğrulama PSNR  35.10 dB  lr 3.0e-04  111 ms/adım  geçen 0.7 dk  kalan ~14.1 dk
+  adım    800/8000  kayıp 4.683e-04  doğrulama PSNR  35.47 dB  lr 2.9e-04  114 ms/adım  geçen 1.5 dk  kalan ~13.6 dk
+  adım   1200/8000  kayıp 4.082e-04  doğrulama PSNR  36.47 dB  lr 2.8e-04  112 ms/adım  geçen 2.3 dk  kalan ~12.9 dk
+  adım   1600/8000  kayıp 4.166e-04  doğrulama PSNR  36.69 dB  lr 2.7e-04  112 ms/adım  geçen 3.0 dk  kalan ~12.1 dk
+  adım   2000/8000  kayıp 3.932e-04  doğrulama PSNR  37.09 dB  lr 2.6e-04  111 ms/adım  geçen 3.8 dk  kalan ~11.4 dk
+  adım   2400/8000  kayıp 3.586e-04  doğrulama PSNR  37.38 dB  lr 2.4e-04  112 ms/adım  geçen 4.5 dk  kalan ~10.6 dk
+  adım   2800/8000  kayıp 3.420e-04  doğrulama PSNR  37.10 dB  lr 2.2e-04  111 ms/adım  geçen 5.3 dk  kalan ~9.8 dk
+  adım   3200/8000  kayıp 3.353e-04  doğrulama PSNR  37.28 dB  lr 2.0e-04  113 ms/adım  geçen 6.1 dk  kalan ~9.1 dk
+  adım   3600/8000  kayıp 3.537e-04  doğrulama PSNR  37.32 dB  lr 1.8e-04  111 ms/adım  geçen 6.8 dk  kalan ~8.3 dk
+  adım   4000/8000  kayıp 3.127e-04  doğrulama PSNR  37.82 dB  lr 1.6e-04  113 ms/adım  geçen 7.6 dk  kalan ~7.6 dk
+  adım   4400/8000  kayıp 3.129e-04  doğrulama PSNR  37.26 dB  lr 1.3e-04  111 ms/adım  geçen 8.3 dk  kalan ~6.8 dk
+  adım   4800/8000  kayıp 3.009e-04  doğrulama PSNR  37.96 dB  lr 1.1e-04  113 ms/adım  geçen 9.1 dk  kalan ~6.1 dk
+  adım   5200/8000  kayıp 3.022e-04  doğrulama PSNR  38.05 dB  lr 8.9e-05  111 ms/adım  geçen 9.9 dk  kalan ~5.3 dk
+  adım   5600/8000  kayıp 2.951e-04  doğrulama PSNR  37.95 dB  lr 7.0e-05  113 ms/adım  geçen 10.6 dk  kalan ~4.6 dk
+  adım   6000/8000  kayıp 2.835e-04  doğrulama PSNR  37.91 dB  lr 5.2e-05  112 ms/adım  geçen 11.4 dk  kalan ~3.8 dk
+  adım   6400/8000  kayıp 2.930e-04  doğrulama PSNR  38.08 dB  lr 3.8e-05  113 ms/adım  geçen 12.1 dk  kalan ~3.0 dk
+  adım   6800/8000  kayıp 2.762e-04  doğrulama PSNR  38.19 dB  lr 2.6e-05  113 ms/adım  geçen 12.9 dk  kalan ~2.3 dk
+  adım   7200/8000  kayıp 2.794e-04  doğrulama PSNR  38.18 dB  lr 1.7e-05  113 ms/adım  geçen 13.7 dk  kalan ~1.5 dk
+  adım   7600/8000  kayıp 2.774e-04  doğrulama PSNR  38.16 dB  lr 1.2e-05  112 ms/adım  geçen 14.4 dk  kalan ~0.8 dk
+  adım   8000/8000  kayıp 2.751e-04  doğrulama PSNR  38.21 dB  lr 1.0e-05  113 ms/adım  geçen 15.2 dk  kalan ~0.0 dk
+[Gercek_d8_s1] bitti: son doğrulama PSNR 38.21 dB (girdi 27.54 dB), 112.1 ms/adım, toplam 15.2 dk
+2026-12-08 00:28:03 Bitti: Gercek d8 s1
+2026-12-08 00:28:03 Başlıyor: G d17 s2
+[G_d17_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 2.4 sn
+  adım    400/8000  kayıp 1.570e-03  doğrulama PSNR  29.18 dB  lr 3.0e-04  266 ms/adım  geçen 1.8 dk  kalan ~34.0 dk
+  adım    800/8000  kayıp 6.396e-04  doğrulama PSNR  32.03 dB  lr 2.9e-04  265 ms/adım  geçen 3.6 dk  kalan ~32.3 dk
+  adım   1200/8000  kayıp 4.009e-04  doğrulama PSNR  33.23 dB  lr 2.8e-04  265 ms/adım  geçen 5.4 dk  kalan ~30.5 dk
+  adım   1600/8000  kayıp 3.770e-04  doğrulama PSNR  33.97 dB  lr 2.7e-04  266 ms/adım  geçen 7.2 dk  kalan ~28.7 dk
+  adım   2000/8000  kayıp 3.027e-04  doğrulama PSNR  33.91 dB  lr 2.6e-04  266 ms/adım  geçen 9.0 dk  kalan ~27.0 dk
+  adım   2400/8000  kayıp 3.117e-04  doğrulama PSNR  33.73 dB  lr 2.4e-04  265 ms/adım  geçen 10.8 dk  kalan ~25.2 dk
+  adım   2800/8000  kayıp 2.900e-04  doğrulama PSNR  34.13 dB  lr 2.2e-04  267 ms/adım  geçen 12.6 dk  kalan ~23.4 dk
+  adım   3200/8000  kayıp 2.816e-04  doğrulama PSNR  34.80 dB  lr 2.0e-04  278 ms/adım  geçen 14.4 dk  kalan ~21.6 dk
+  adım   3600/8000  kayıp 2.608e-04  doğrulama PSNR  34.78 dB  lr 1.8e-04  300 ms/adım  geçen 16.4 dk  kalan ~20.0 dk
+  adım   4000/8000  kayıp 2.424e-04  doğrulama PSNR  34.60 dB  lr 1.6e-04  278 ms/adım  geçen 18.3 dk  kalan ~18.3 dk
+  adım   4400/8000  kayıp 2.136e-04  doğrulama PSNR  34.92 dB  lr 1.3e-04  276 ms/adım  geçen 20.3 dk  kalan ~16.6 dk
+  adım   4800/8000  kayıp 2.255e-04  doğrulama PSNR  34.77 dB  lr 1.1e-04  270 ms/adım  geçen 22.2 dk  kalan ~14.8 dk
+  adım   5200/8000  kayıp 2.125e-04  doğrulama PSNR  34.49 dB  lr 8.9e-05  277 ms/adım  geçen 24.1 dk  kalan ~13.0 dk
+  adım   5600/8000  kayıp 2.067e-04  doğrulama PSNR  35.12 dB  lr 7.0e-05  269 ms/adım  geçen 25.9 dk  kalan ~11.1 dk
+  adım   6000/8000  kayıp 1.916e-04  doğrulama PSNR  35.12 dB  lr 5.2e-05  270 ms/adım  geçen 27.8 dk  kalan ~9.3 dk
+  adım   6400/8000  kayıp 1.929e-04  doğrulama PSNR  35.29 dB  lr 3.8e-05  289 ms/adım  geçen 29.7 dk  kalan ~7.4 dk
+  adım   6800/8000  kayıp 1.839e-04  doğrulama PSNR  34.99 dB  lr 2.6e-05  275 ms/adım  geçen 31.6 dk  kalan ~5.6 dk
+  adım   7200/8000  kayıp 1.953e-04  doğrulama PSNR  34.96 dB  lr 1.7e-05  267 ms/adım  geçen 33.4 dk  kalan ~3.7 dk
+  adım   7600/8000  kayıp 1.985e-04  doğrulama PSNR  35.01 dB  lr 1.2e-05  264 ms/adım  geçen 35.2 dk  kalan ~1.9 dk
+  adım   8000/8000  kayıp 1.796e-04  doğrulama PSNR  35.14 dB  lr 1.0e-05  265 ms/adım  geçen 37.0 dk  kalan ~0.0 dk
+[G_d17_s2] bitti: son doğrulama PSNR 35.14 dB (girdi 27.54 dB), 272.8 ms/adım, toplam 37.0 dk
+2026-12-08 01:05:07 Bitti: G d17 s2
+2026-12-08 01:05:07 Başlıyor: Gercek d17 s2
+[Gercek_d17_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.2 sn
+  adım    400/8000  kayıp 1.019e-03  doğrulama PSNR  33.27 dB  lr 3.0e-04  270 ms/adım  geçen 1.8 dk  kalan ~34.3 dk
+  adım    800/8000  kayıp 6.413e-04  doğrulama PSNR  34.92 dB  lr 2.9e-04  338 ms/adım  geçen 4.1 dk  kalan ~36.5 dk
+  adım   1200/8000  kayıp 5.346e-04  doğrulama PSNR  35.13 dB  lr 2.8e-04  312 ms/adım  geçen 6.4 dk  kalan ~36.4 dk
+  adım   1600/8000  kayıp 4.700e-04  doğrulama PSNR  36.43 dB  lr 2.7e-04  292 ms/adım  geçen 8.7 dk  kalan ~34.8 dk
+  adım   2000/8000  kayıp 4.177e-04  doğrulama PSNR  35.26 dB  lr 2.6e-04  285 ms/adım  geçen 10.7 dk  kalan ~32.1 dk
+  adım   2400/8000  kayıp 4.079e-04  doğrulama PSNR  36.43 dB  lr 2.4e-04  312 ms/adım  geçen 12.8 dk  kalan ~29.8 dk
+  adım   2800/8000  kayıp 4.107e-04  doğrulama PSNR  36.66 dB  lr 2.2e-04  316 ms/adım  geçen 14.9 dk  kalan ~27.6 dk
+  adım   3200/8000  kayıp 3.964e-04  doğrulama PSNR  36.90 dB  lr 2.0e-04  316 ms/adım  geçen 17.0 dk  kalan ~25.5 dk
+  adım   3600/8000  kayıp 3.745e-04  doğrulama PSNR  37.09 dB  lr 1.8e-04  305 ms/adım  geçen 19.0 dk  kalan ~23.2 dk
+  adım   4000/8000  kayıp 3.648e-04  doğrulama PSNR  37.07 dB  lr 1.6e-04  276 ms/adım  geçen 20.9 dk  kalan ~20.9 dk
+  adım   4400/8000  kayıp 3.212e-04  doğrulama PSNR  37.10 dB  lr 1.3e-04  282 ms/adım  geçen 22.8 dk  kalan ~18.7 dk
+  adım   4800/8000  kayıp 3.487e-04  doğrulama PSNR  37.08 dB  lr 1.1e-04  299 ms/adım  geçen 24.8 dk  kalan ~16.5 dk
+  adım   5200/8000  kayıp 3.413e-04  doğrulama PSNR  36.99 dB  lr 8.9e-05  311 ms/adım  geçen 26.8 dk  kalan ~14.5 dk
+  adım   5600/8000  kayıp 3.266e-04  doğrulama PSNR  37.67 dB  lr 7.0e-05  285 ms/adım  geçen 28.8 dk  kalan ~12.3 dk
+  adım   6000/8000  kayıp 3.251e-04  doğrulama PSNR  37.78 dB  lr 5.2e-05  314 ms/adım  geçen 30.7 dk  kalan ~10.2 dk
+  adım   6400/8000  kayıp 3.144e-04  doğrulama PSNR  37.77 dB  lr 3.8e-05  283 ms/adım  geçen 32.7 dk  kalan ~8.2 dk
+  adım   6800/8000  kayıp 2.943e-04  doğrulama PSNR  37.76 dB  lr 2.6e-05  292 ms/adım  geçen 34.7 dk  kalan ~6.1 dk
+  adım   7200/8000  kayıp 3.144e-04  doğrulama PSNR  37.82 dB  lr 1.7e-05  278 ms/adım  geçen 36.7 dk  kalan ~4.1 dk
+  adım   7600/8000  kayıp 3.244e-04  doğrulama PSNR  37.88 dB  lr 1.2e-05  282 ms/adım  geçen 38.6 dk  kalan ~2.0 dk
+  adım   8000/8000  kayıp 2.908e-04  doğrulama PSNR  37.91 dB  lr 1.0e-05  306 ms/adım  geçen 40.6 dk  kalan ~0.0 dk
+[Gercek_d17_s2] bitti: son doğrulama PSNR 37.91 dB (girdi 27.54 dB), 299.9 ms/adım, toplam 40.7 dk
+2026-12-08 01:45:53 Bitti: Gercek d17 s2
+2026-12-08 01:45:53 Başlıyor: PG d17 s2
+[PG_d17_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 3.2 sn
+  adım    400/8000  kayıp 1.335e-03  doğrulama PSNR  30.42 dB  lr 3.0e-04  272 ms/adım  geçen 1.9 dk  kalan ~35.3 dk
+  adım    800/8000  kayıp 8.959e-04  doğrulama PSNR  31.76 dB  lr 2.9e-04  270 ms/adım  geçen 3.7 dk  kalan ~33.2 dk
+  adım   1200/8000  kayıp 8.297e-04  doğrulama PSNR  32.49 dB  lr 2.8e-04  270 ms/adım  geçen 5.5 dk  kalan ~31.3 dk
+  adım   1600/8000  kayıp 8.572e-04  doğrulama PSNR  32.77 dB  lr 2.7e-04  270 ms/adım  geçen 7.4 dk  kalan ~29.4 dk
+  adım   2000/8000  kayıp 7.487e-04  doğrulama PSNR  32.55 dB  lr 2.6e-04  270 ms/adım  geçen 9.2 dk  kalan ~27.6 dk
+  adım   2400/8000  kayıp 7.973e-04  doğrulama PSNR  32.74 dB  lr 2.4e-04  269 ms/adım  geçen 11.0 dk  kalan ~25.7 dk
+  adım   2800/8000  kayıp 6.291e-04  doğrulama PSNR  33.40 dB  lr 2.2e-04  269 ms/adım  geçen 12.8 dk  kalan ~23.8 dk
+  adım   3200/8000  kayıp 3.425e-04  doğrulama PSNR  35.63 dB  lr 2.0e-04  283 ms/adım  geçen 14.7 dk  kalan ~22.1 dk
+  adım   3600/8000  kayıp 2.626e-04  doğrulama PSNR  35.79 dB  lr 1.8e-04  281 ms/adım  geçen 16.6 dk  kalan ~20.3 dk
+  adım   4000/8000  kayıp 2.449e-04  doğrulama PSNR  34.89 dB  lr 1.6e-04  280 ms/adım  geçen 18.5 dk  kalan ~18.5 dk
+  adım   4400/8000  kayıp 2.105e-04  doğrulama PSNR  35.52 dB  lr 1.3e-04  268 ms/adım  geçen 20.4 dk  kalan ~16.7 dk
+  adım   4800/8000  kayıp 2.161e-04  doğrulama PSNR  35.87 dB  lr 1.1e-04  266 ms/adım  geçen 22.2 dk  kalan ~14.8 dk
+  adım   5200/8000  kayıp 2.011e-04  doğrulama PSNR  34.87 dB  lr 8.9e-05  264 ms/adım  geçen 23.9 dk  kalan ~12.9 dk
+  adım   5600/8000  kayıp 1.891e-04  doğrulama PSNR  35.33 dB  lr 7.0e-05  265 ms/adım  geçen 25.7 dk  kalan ~11.0 dk
+  adım   6000/8000  kayıp 1.778e-04  doğrulama PSNR  35.55 dB  lr 5.2e-05  264 ms/adım  geçen 27.5 dk  kalan ~9.2 dk
+  adım   6400/8000  kayıp 1.738e-04  doğrulama PSNR  35.87 dB  lr 3.8e-05  264 ms/adım  geçen 29.3 dk  kalan ~7.3 dk
+  adım   6800/8000  kayıp 1.637e-04  doğrulama PSNR  36.01 dB  lr 2.6e-05  265 ms/adım  geçen 31.1 dk  kalan ~5.5 dk
+  adım   7200/8000  kayıp 1.712e-04  doğrulama PSNR  35.81 dB  lr 1.7e-05  264 ms/adım  geçen 32.9 dk  kalan ~3.7 dk
+  adım   7600/8000  kayıp 1.790e-04  doğrulama PSNR  35.76 dB  lr 1.2e-05  265 ms/adım  geçen 34.7 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 1.630e-04  doğrulama PSNR  35.87 dB  lr 1.0e-05  265 ms/adım  geçen 36.5 dk  kalan ~0.0 dk
+[PG_d17_s2] bitti: son doğrulama PSNR 35.87 dB (girdi 27.54 dB), 269.2 ms/adım, toplam 36.5 dk
+2026-12-08 02:22:29 Bitti: PG d17 s2
+2026-12-08 02:22:29 Başlıyor: GC d17 s2
+[GC_d17_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 2.7 sn
+  adım    400/8000  kayıp 1.749e-03  doğrulama PSNR  30.59 dB  lr 3.0e-04  264 ms/adım  geçen 1.8 dk  kalan ~33.7 dk
+  adım    800/8000  kayıp 1.225e-03  doğrulama PSNR  31.90 dB  lr 2.9e-04  264 ms/adım  geçen 3.6 dk  kalan ~32.1 dk
+  adım   1200/8000  kayıp 9.164e-04  doğrulama PSNR  32.93 dB  lr 2.8e-04  264 ms/adım  geçen 5.4 dk  kalan ~30.3 dk
+  adım   1600/8000  kayıp 6.653e-04  doğrulama PSNR  34.25 dB  lr 2.7e-04  266 ms/adım  geçen 7.1 dk  kalan ~28.6 dk
+  adım   2000/8000  kayıp 4.983e-04  doğrulama PSNR  33.73 dB  lr 2.6e-04  263 ms/adım  geçen 8.9 dk  kalan ~26.8 dk
+  adım   2400/8000  kayıp 4.843e-04  doğrulama PSNR  35.04 dB  lr 2.4e-04  264 ms/adım  geçen 10.7 dk  kalan ~25.0 dk
+  adım   2800/8000  kayıp 4.244e-04  doğrulama PSNR  34.39 dB  lr 2.2e-04  263 ms/adım  geçen 12.5 dk  kalan ~23.2 dk
+  adım   3200/8000  kayıp 3.936e-04  doğrulama PSNR  35.83 dB  lr 2.0e-04  263 ms/adım  geçen 14.3 dk  kalan ~21.4 dk
+  adım   3600/8000  kayıp 3.750e-04  doğrulama PSNR  36.20 dB  lr 1.8e-04  263 ms/adım  geçen 16.1 dk  kalan ~19.6 dk
+  adım   4000/8000  kayıp 3.506e-04  doğrulama PSNR  35.33 dB  lr 1.6e-04  264 ms/adım  geçen 17.8 dk  kalan ~17.8 dk
+  adım   4400/8000  kayıp 3.192e-04  doğrulama PSNR  36.55 dB  lr 1.3e-04  263 ms/adım  geçen 19.6 dk  kalan ~16.1 dk
+  adım   4800/8000  kayıp 3.176e-04  doğrulama PSNR  36.38 dB  lr 1.1e-04  263 ms/adım  geçen 21.4 dk  kalan ~14.3 dk
+  adım   5200/8000  kayıp 3.125e-04  doğrulama PSNR  36.35 dB  lr 8.9e-05  266 ms/adım  geçen 23.2 dk  kalan ~12.5 dk
+  adım   5600/8000  kayıp 3.163e-04  doğrulama PSNR  36.47 dB  lr 7.0e-05  262 ms/adım  geçen 25.0 dk  kalan ~10.7 dk
+  adım   6000/8000  kayıp 2.967e-04  doğrulama PSNR  36.77 dB  lr 5.2e-05  264 ms/adım  geçen 26.8 dk  kalan ~8.9 dk
+  adım   6400/8000  kayıp 2.955e-04  doğrulama PSNR  36.26 dB  lr 3.8e-05  262 ms/adım  geçen 28.5 dk  kalan ~7.1 dk
+  adım   6800/8000  kayıp 2.845e-04  doğrulama PSNR  36.55 dB  lr 2.6e-05  263 ms/adım  geçen 30.3 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 3.007e-04  doğrulama PSNR  36.50 dB  lr 1.7e-05  262 ms/adım  geçen 32.1 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 3.036e-04  doğrulama PSNR  36.55 dB  lr 1.2e-05  264 ms/adım  geçen 33.9 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 2.825e-04  doğrulama PSNR  36.69 dB  lr 1.0e-05  263 ms/adım  geçen 35.7 dk  kalan ~0.0 dk
+[GC_d17_s2] bitti: son doğrulama PSNR 36.69 dB (girdi 27.54 dB), 263.4 ms/adım, toplam 35.7 dk
+2026-12-08 02:58:16 Bitti: GC d17 s2
+2026-12-08 02:58:16 Başlıyor: PGC d17 s2
+[PGC_d17_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 558,403 parametre, mps/fp32, 8000 adım, hazırlık 2.7 sn
+  adım    400/8000  kayıp 1.505e-03  doğrulama PSNR  31.02 dB  lr 3.0e-04  265 ms/adım  geçen 1.8 dk  kalan ~33.8 dk
+  adım    800/8000  kayıp 1.106e-03  doğrulama PSNR  32.66 dB  lr 2.9e-04  263 ms/adım  geçen 3.6 dk  kalan ~32.1 dk
+  adım   1200/8000  kayıp 7.260e-04  doğrulama PSNR  34.23 dB  lr 2.8e-04  264 ms/adım  geçen 5.4 dk  kalan ~30.3 dk
+  adım   1600/8000  kayıp 5.710e-04  doğrulama PSNR  34.87 dB  lr 2.7e-04  263 ms/adım  geçen 7.1 dk  kalan ~28.6 dk
+  adım   2000/8000  kayıp 4.234e-04  doğrulama PSNR  35.45 dB  lr 2.6e-04  266 ms/adım  geçen 8.9 dk  kalan ~26.8 dk
+  adım   2400/8000  kayıp 4.111e-04  doğrulama PSNR  36.07 dB  lr 2.4e-04  264 ms/adım  geçen 10.7 dk  kalan ~25.0 dk
+  adım   2800/8000  kayıp 3.721e-04  doğrulama PSNR  35.71 dB  lr 2.2e-04  269 ms/adım  geçen 12.5 dk  kalan ~23.2 dk
+  adım   3200/8000  kayıp 3.409e-04  doğrulama PSNR  37.10 dB  lr 2.0e-04  263 ms/adım  geçen 14.3 dk  kalan ~21.4 dk
+  adım   3600/8000  kayıp 3.279e-04  doğrulama PSNR  36.86 dB  lr 1.8e-04  263 ms/adım  geçen 16.1 dk  kalan ~19.7 dk
+  adım   4000/8000  kayıp 3.059e-04  doğrulama PSNR  36.95 dB  lr 1.6e-04  264 ms/adım  geçen 17.9 dk  kalan ~17.9 dk
+  adım   4400/8000  kayıp 2.715e-04  doğrulama PSNR  37.61 dB  lr 1.3e-04  263 ms/adım  geçen 19.7 dk  kalan ~16.1 dk
+  adım   4800/8000  kayıp 2.788e-04  doğrulama PSNR  37.56 dB  lr 1.1e-04  264 ms/adım  geçen 21.4 dk  kalan ~14.3 dk
+  adım   5200/8000  kayıp 2.761e-04  doğrulama PSNR  37.53 dB  lr 8.9e-05  263 ms/adım  geçen 23.2 dk  kalan ~12.5 dk
+  adım   5600/8000  kayıp 2.645e-04  doğrulama PSNR  37.87 dB  lr 7.0e-05  264 ms/adım  geçen 25.0 dk  kalan ~10.7 dk
+  adım   6000/8000  kayıp 2.499e-04  doğrulama PSNR  37.95 dB  lr 5.2e-05  266 ms/adım  geçen 26.8 dk  kalan ~8.9 dk
+  adım   6400/8000  kayıp 2.458e-04  doğrulama PSNR  37.99 dB  lr 3.8e-05  264 ms/adım  geçen 28.6 dk  kalan ~7.1 dk
+  adım   6800/8000  kayıp 2.299e-04  doğrulama PSNR  38.06 dB  lr 2.6e-05  263 ms/adım  geçen 30.4 dk  kalan ~5.4 dk
+  adım   7200/8000  kayıp 2.451e-04  doğrulama PSNR  37.96 dB  lr 1.7e-05  263 ms/adım  geçen 32.2 dk  kalan ~3.6 dk
+  adım   7600/8000  kayıp 2.524e-04  doğrulama PSNR  38.06 dB  lr 1.2e-05  265 ms/adım  geçen 34.0 dk  kalan ~1.8 dk
+  adım   8000/8000  kayıp 2.322e-04  doğrulama PSNR  38.01 dB  lr 1.0e-05  264 ms/adım  geçen 35.7 dk  kalan ~0.0 dk
+[PGC_d17_s2] bitti: son doğrulama PSNR 38.01 dB (girdi 27.54 dB), 263.7 ms/adım, toplam 35.8 dk
+2026-12-08 03:34:06 Bitti: PGC d17 s2
+2026-12-08 03:34:06 Başlıyor: G d8 s2
+[G_d8_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 2.9 sn
+  adım    400/8000  kayıp 4.280e-04  doğrulama PSNR  33.98 dB  lr 3.0e-04  111 ms/adım  geçen 0.7 dk  kalan ~13.9 dk
+  adım    800/8000  kayıp 3.134e-04  doğrulama PSNR  34.89 dB  lr 2.9e-04  112 ms/adım  geçen 1.5 dk  kalan ~13.4 dk
+  adım   1200/8000  kayıp 2.893e-04  doğrulama PSNR  35.17 dB  lr 2.8e-04  111 ms/adım  geçen 2.2 dk  kalan ~12.7 dk
+  adım   1600/8000  kayıp 2.477e-04  doğrulama PSNR  35.35 dB  lr 2.7e-04  112 ms/adım  geçen 3.0 dk  kalan ~12.0 dk
+  adım   2000/8000  kayıp 2.177e-04  doğrulama PSNR  35.53 dB  lr 2.6e-04  110 ms/adım  geçen 3.7 dk  kalan ~11.2 dk
+  adım   2400/8000  kayıp 2.145e-04  doğrulama PSNR  35.47 dB  lr 2.4e-04  112 ms/adım  geçen 4.5 dk  kalan ~10.5 dk
+  adım   2800/8000  kayıp 2.288e-04  doğrulama PSNR  34.80 dB  lr 2.2e-04  111 ms/adım  geçen 5.3 dk  kalan ~9.8 dk
+  adım   3200/8000  kayıp 2.104e-04  doğrulama PSNR  35.45 dB  lr 2.0e-04  111 ms/adım  geçen 6.0 dk  kalan ~9.0 dk
+  adım   3600/8000  kayıp 2.152e-04  doğrulama PSNR  35.16 dB  lr 1.8e-04  111 ms/adım  geçen 6.8 dk  kalan ~8.3 dk
+  adım   4000/8000  kayıp 1.979e-04  doğrulama PSNR  35.23 dB  lr 1.6e-04  111 ms/adım  geçen 7.5 dk  kalan ~7.5 dk
+  adım   4400/8000  kayıp 1.789e-04  doğrulama PSNR  35.44 dB  lr 1.3e-04  112 ms/adım  geçen 8.3 dk  kalan ~6.8 dk
+  adım   4800/8000  kayıp 1.930e-04  doğrulama PSNR  35.10 dB  lr 1.1e-04  110 ms/adım  geçen 9.0 dk  kalan ~6.0 dk
+  adım   5200/8000  kayıp 1.749e-04  doğrulama PSNR  35.35 dB  lr 8.9e-05  111 ms/adım  geçen 9.8 dk  kalan ~5.3 dk
+  adım   5600/8000  kayıp 1.799e-04  doğrulama PSNR  35.28 dB  lr 7.0e-05  110 ms/adım  geçen 10.5 dk  kalan ~4.5 dk
+  adım   6000/8000  kayıp 1.694e-04  doğrulama PSNR  35.70 dB  lr 5.2e-05  112 ms/adım  geçen 11.3 dk  kalan ~3.8 dk
+  adım   6400/8000  kayıp 1.712e-04  doğrulama PSNR  35.68 dB  lr 3.8e-05  110 ms/adım  geçen 12.0 dk  kalan ~3.0 dk
+  adım   6800/8000  kayıp 1.660e-04  doğrulama PSNR  35.51 dB  lr 2.6e-05  112 ms/adım  geçen 12.8 dk  kalan ~2.3 dk
+  adım   7200/8000  kayıp 1.745e-04  doğrulama PSNR  35.52 dB  lr 1.7e-05  111 ms/adım  geçen 13.5 dk  kalan ~1.5 dk
+  adım   7600/8000  kayıp 1.859e-04  doğrulama PSNR  35.50 dB  lr 1.2e-05  111 ms/adım  geçen 14.3 dk  kalan ~0.8 dk
+  adım   8000/8000  kayıp 1.666e-04  doğrulama PSNR  35.65 dB  lr 1.0e-05  111 ms/adım  geçen 15.0 dk  kalan ~0.0 dk
+[G_d8_s2] bitti: son doğrulama PSNR 35.65 dB (girdi 27.54 dB), 111.0 ms/adım, toplam 15.1 dk
+2026-12-08 03:49:15 Bitti: G d8 s2
+2026-12-08 03:49:15 Başlıyor: Gercek d8 s2
+[Gercek_d8_s2] 30300 yama (101 görüntü), doğrulama 48 blok (19 görüntü, girdi PSNR 27.54 dB), 225,475 parametre, mps/fp32, 8000 adım, hazırlık 2.2 sn
+  adım    400/8000  kayıp 6.003e-04  doğrulama PSNR  35.22 dB  lr 3.0e-04  111 ms/adım  geçen 0.7 dk  kalan ~13.9 dk
+  adım    800/8000  kayıp 4.859e-04  doğrulama PSNR  36.01 dB  lr 2.9e-04  110 ms/adım  geçen 1.5 dk  kalan ~13.4 dk
+  adım   1200/8000  kayıp 4.510e-04  doğrulama PSNR  36.10 dB  lr 2.8e-04  111 ms/adım  geçen 2.2 dk  kalan ~12.7 dk
+  adım   1600/8000  kayıp 3.942e-04  doğrulama PSNR  36.80 dB  lr 2.7e-04  110 ms/adım  geçen 3.0 dk  kalan ~11.9 dk
+  adım   2000/8000  kayıp 3.522e-04  doğrulama PSNR  36.66 dB  lr 2.6e-04  112 ms/adım  geçen 3.7 dk  kalan ~11.2 dk
+  adım   2400/8000  kayıp 3.380e-04  doğrulama PSNR  37.47 dB  lr 2.4e-04  111 ms/adım  geçen 4.5 dk  kalan ~10.5 dk
+  adım   2800/8000  kayıp 3.519e-04  doğrulama PSNR  36.82 dB  lr 2.2e-04  110 ms/adım  geçen 5.2 dk  kalan ~9.7 dk
+  adım   3200/8000  kayıp 3.425e-04  doğrulama PSNR  37.49 dB  lr 2.0e-04  111 ms/adım  geçen 6.0 dk  kalan ~9.0 dk
+  adım   3600/8000  kayıp 3.268e-04  doğrulama PSNR  37.30 dB  lr 1.8e-04  110 ms/adım  geçen 6.7 dk  kalan ~8.2 dk
+  adım   4000/8000  kayıp 3.197e-04  doğrulama PSNR  37.70 dB  lr 1.6e-04  111 ms/adım  geçen 7.5 dk  kalan ~7.5 dk
+  adım   4400/8000  kayıp 2.866e-04  doğrulama PSNR  37.54 dB  lr 1.3e-04  110 ms/adım  geçen 8.2 dk  kalan ~6.7 dk
+  adım   4800/8000  kayıp 3.101e-04  doğrulama PSNR  38.04 dB  lr 1.1e-04  112 ms/adım  geçen 9.0 dk  kalan ~6.0 dk
+  adım   5200/8000  kayıp 2.906e-04  doğrulama PSNR  38.01 dB  lr 8.9e-05  111 ms/adım  geçen 9.7 dk  kalan ~5.2 dk
+  adım   5600/8000  kayıp 2.894e-04  doğrulama PSNR  37.91 dB  lr 7.0e-05  111 ms/adım  geçen 10.5 dk  kalan ~4.5 dk
+  adım   6000/8000  kayıp 2.896e-04  doğrulama PSNR  38.13 dB  lr 5.2e-05  111 ms/adım  geçen 11.2 dk  kalan ~3.7 dk
+  adım   6400/8000  kayıp 2.809e-04  doğrulama PSNR  38.12 dB  lr 3.8e-05  111 ms/adım  geçen 12.0 dk  kalan ~3.0 dk
+  adım   6800/8000  kayıp 2.656e-04  doğrulama PSNR  38.18 dB  lr 2.6e-05  111 ms/adım  geçen 12.7 dk  kalan ~2.2 dk
+  adım   7200/8000  kayıp 2.839e-04  doğrulama PSNR  38.10 dB  lr 1.7e-05  110 ms/adım  geçen 13.5 dk  kalan ~1.5 dk
+  adım   7600/8000  kayıp 2.958e-04  doğrulama PSNR  38.21 dB  lr 1.2e-05  111 ms/adım  geçen 14.2 dk  kalan ~0.7 dk
+  adım   8000/8000  kayıp 2.619e-04  doğrulama PSNR  38.20 dB  lr 1.0e-05  110 ms/adım  geçen 15.0 dk  kalan ~0.0 dk
+[Gercek_d8_s2] bitti: son doğrulama PSNR 38.20 dB (girdi 27.54 dB), 110.5 ms/adım, toplam 15.0 dk
+2026-12-08 04:04:19 Bitti: Gercek d8 s2
+2026-12-08 04:04:19 Kuyruk bitti: 21 başarılı, 0 atlandı, 0 hatalı

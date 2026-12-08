@@ -1,0 +1,27 @@
+# Büyük ara dosyalar: işlenmiş SIDD verisi (≈ 2,3 GB) betikler/01_veri_hazirla.py ile yeniden üretilir
+veri/islenmis/
+*.tar
+*.npz
+
+# Notebook'un çalışırken ürettiği önizleme şekilleri (rapor şekilleri sonuclar/sekiller/ altında, depoda)
+sonuclar/notebook_sekilleri/
+
+# Python / Jupyter / pytest
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Gradio ve işletim sistemi
+.gradio/
+flagged/
+.DS_Store
+*.tmp
+
+# NOT: Eğitilmiş modeller (sonuclar/modeller/*.pt, 21 × ≈ 2,2 MB) bilerek depoya dahildir.
+
+# Rapor çalışma dosyaları (Şekil 1 gurultu/cizim.py içinden üretilir)
+rapor/sekiller/onizleme/
+rapor/akis_diyagrami.py

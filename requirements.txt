@@ -1,0 +1,26 @@
+# BIL458 Dönem Projesi — Python 3.11 ortamı (deneylerin yapıldığı sürümler; MacBook Air M4, macOS)
+# Kurulum: python3.11 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# Yöntem ve deneyler (gurultu/, betikler/)
+numpy==2.4.6
+scipy==1.17.1
+scikit-image==0.26.0
+opencv-python-headless==5.1.0.95
+torch==2.15.0
+pandas==3.1.2
+matplotlib==3.11.2
+
+# Notebook ve testler
+jupyter==1.1.1
+nbconvert==7.17.2
+nbformat==5.11.1
+ipykernel==7.4.0
+pytest==9.2.0
+
+# Demo (demo_app.py) ve HEIC desteği
+gradio==6.33.0
+pillow==13.0.0
+pillow-heif==1.9.0
+
+# Rapor üretimi (rapor/rapor_olustur.py)
+python-docx==1.2.0
