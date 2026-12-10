@@ -119,6 +119,7 @@ md(r'''
 **Ekip:** Murat Emre Abatay (23120205068), Ahmet Hamza Yavuz (23120205059)
 **Dersi veren:** Doç. Dr. Murat GEZER
 **Kod deposu:** https://github.com/muratemreabatay/bil458-gurultu-giderme
+**Yapay zekâ kullanımı:** Kod, analiz, rapor ve sunumun hazırlanmasında Claude (Anthropic) kullanılmıştır; ayrıntılar raporun 6. bölümünde.
 
 > Teslimden önce: *Kernel → Restart & Run All* ile baştan sona hatasız çalıştığını doğrulayın. Bu notebook HIZLI kipte
 > (varsayılan) yaklaşık 3–5 dakikada, yalnız CPU ile baştan sona çalışır; son hücre toplam süreyi ve ortamı yazdırır.

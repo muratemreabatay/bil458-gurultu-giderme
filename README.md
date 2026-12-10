@@ -167,6 +167,9 @@ Ana bulgular: beyaz Gauss gürültüsüyle eğitilen DnCNN-G ile gerçek çiftle
 * MPS ve CPU arasında kayan nokta farkları 8 bit nicelemede tek tük pikseli değiştirebilir; notebook bu nedenle yeniden
   hesaplama denetimlerinde küçük bir tolerans (PSNR 5·10⁻³ dB) kullanır.
 
+## Yapay zekâ kullanımı
+Projede Anthropic'in Claude modeli (Claude Code masaüstü uygulaması) kodlama ve yazım yardımcısı olarak kullanıldı: konu önerisi ve deney tasarımının ayrıntılandırılması, `gurultu/` paketi, betikler, testler, notebook üreticisi ve demo uygulaması, eğitim ve değerlendirmenin çalıştırılması, analiz, tablo ve şekiller, rapor taslağı, sunum ve demo videosu. Konu, görev dağılımı ve teslim kararları ekibindir. Ayrıntılar raporun 6. bölümünde.
+
 ## Kaynaklar
 * A. Abdelhamed, S. Lin, M. S. Brown. A High-Quality Denoising Dataset for Smartphone Cameras. CVPR 2018.
 * K. Zhang, W. Zuo, Y. Chen, D. Meng, L. Zhang. Beyond a Gaussian Denoiser: Residual Learning of Deep CNN for Image Denoising. IEEE TIP 2017.
